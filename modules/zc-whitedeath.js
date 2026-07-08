@@ -15,7 +15,8 @@ ModManager.modules.push(function(){
                     data:{
                         boxZcWhiteDeath:{
                             EN:"from Zombicide: White Death",
-                            IT:"da Zombicide: White Death"
+                            IT:"da Zombicide: White Death",
+                            PL:"z Zombicide: White Death"
                         }
                     }
                 },{

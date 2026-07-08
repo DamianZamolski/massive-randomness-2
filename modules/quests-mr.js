@@ -4,13 +4,15 @@ ModManager.modules.push(function(){
         QUESTVICTORY = [
             {
                 IT:[ "la Missione termina con una vittoria", "terminare la Missione con una vittoria" ],
-                EN:[ "the Mission ends with a victory", "end the Mission with a victory" ]
+                EN:[ "the Mission ends with a victory", "end the Mission with a victory" ],
+                PL:[ "Misja kończy się zwycięstwem", "zakończyć Misję zwycięstwem" ]
             }
         ],
         BOSSBEAT = [
             {
                 IT:[ "viene eliminato", "viene eliminata" ],
-                EN:[ "it is eliminated", "it is eliminated" ]
+                EN:[ "it is eliminated", "it is eliminated" ],
+                PL:[ "zostaje wyeliminowany", "zostaje wyeliminowany" ]
             }
         ];
         
@@ -33,11 +35,13 @@ ModManager.modules.push(function(){
                                 classNames:[ "printOnly" ],
                                 name:{
                                     IT:"Modalit&agrave; Master",
-                                    EN:"Master Mode"
+                                    EN:"Master Mode",
+                                    PL:"Tryb Mistrza"
                                 },
                                 explanation:{
                                     IT:"Questa Missione contiene delle informazioni segrete che non devono essere conosciute dai giocatori, per cui dovrebbe essere letta da qualcuno che non partecipa alla partita: il Master.",
-                                    EN:"This Mission contains secret information that must not be known to the players, so it should be read by someone not participating in the game: the Master."
+                                    EN:"This Mission contains secret information that must not be known to the players, so it should be read by someone not participating in the game: the Master.",
+                                    PL:"Ta Misja zawiera tajne informacje, które nie mogą być znane graczom, dlatego powinna ją przeczytać osoba nieuczestnicząca w rozgrywce: Mistrz."
                                 }
                             }
                         ]
@@ -50,17 +54,21 @@ ModManager.modules.push(function(){
                             forMaps:[2],
                             type:"investigation",
                             objective:{
-                                EN:"Talk with enemies and eliminate the culprit to win."
+                                EN:"Talk with enemies and eliminate the culprit to win.",
+                                PL:"Rozmawiaj z wrogami i wyeliminuj winowajcę, aby wygrać."
                             },
                             variants:{
-                                EN:"With randomized culprit."
+                                EN:"With randomized culprit.",
+                                PL:"Z losowym winowajcą."
                             },
                             name:{
-                                EN:"The Investigation"
+                                EN:"The Investigation",
+                                PL:"Śledztwo"
                             },
                             by:{
                                 IT:"Di KesieV",
-                                EN:"By KesieV"
+                                EN:"By KesieV",
+                                PL:"Autorstwa KesieV"
                             },
                             suggestedTilesCount:5,
                             code:{
@@ -161,163 +169,191 @@ ModManager.modules.push(function(){
                                                 suspected:[
                                                     {
                                                         IT: [ "corruptionLord", "il Signore della Corruzione" ],
-                                                        EN: [ "corruptionLord", "the Corruption Lord" ]
+                                                        EN: [ "corruptionLord", "the Corruption Lord" ],
+                                                        PL: [ "corruptionLord", "Władca Spaczenia" ]
                                                     },{
                                                         IT: [ "timeLord", "il Signore del Tempo" ],
-                                                        EN: [ "timeLord", "the Time Lord" ]
+                                                        EN: [ "timeLord", "the Time Lord" ],
+                                                        PL: [ "timeLord", "Władca Czasu" ]
                                                     }
                                                 ],
                                                 informers:[
                                                     {
                                                         IT: [ "corruptionLordServant", "il Servitore della Corruzione" ],
-                                                        EN: [ "corruptionLordServant", "the Corruption Servant" ]
+                                                        EN: [ "corruptionLordServant", "the Corruption Servant" ],
+                                                        PL: [ "corruptionLordServant", "Sługa Spaczenia" ]
                                                     },{
                                                         IT: [ "timeLordServant", "il Servitore del Tempo" ],
-                                                        EN: [ "timeLordServant", "the Time Servant" ]
+                                                        EN: [ "timeLordServant", "the Time Servant" ],
+                                                        PL: [ "timeLordServant", "Sługa Czasu" ]
                                                     }
                                                 ],
                                                 culpritSelf:[
-                                                    { IT:"Sono io il colpevole!", EN: "I'm the culprit!" },
-                                                    { IT:"Ci sono io dietro tutto questo!", EN: "I'm behind all this!" },
-                                                    { IT:"Sono stato io!", EN: "It was me!" },
-                                                    { IT:"Avanti, sono stato io!", EN: "Come on, it was me!" },
+                                                    { IT:"Sono io il colpevole!", EN: "I'm the culprit!", PL:"To ja jestem winowajcą!" },
+                                                    { IT:"Ci sono io dietro tutto questo!", EN: "I'm behind all this!", PL:"To ja stoję za tym wszystkim!" },
+                                                    { IT:"Sono stato io!", EN: "It was me!", PL:"To byłem ja!" },
+                                                    { IT:"Avanti, sono stato io!", EN: "Come on, it was me!", PL:"No dobrze, to byłem ja!" },
                                                 ],
                                                 culpritOther:[
-                                                    { IT: "Quello che andrebbe punito &egrave; {who@1}!", EN: "The one to be punished is {who@1}!" },
-                                                    { IT: "C'&egrave; {who@1} dietro tutto questo!", EN: "There is {who@1} behind all this!" },
-                                                    { IT:"{who:capital@1} &egrave; colui che stai cercando.", EN: "{who:capital@1} is the one you are looking for." },
-                                                    { IT:"So chi stai cercando: &egrave; {who@1}.", EN: "I've the who you want: {who@1}." }
+                                                    { IT: "Quello che andrebbe punito &egrave; {who@1}!", EN: "The one to be punished is {who@1}!", PL:"Ten, kto powinien zostać ukarany, to {who@1}!" },
+                                                    { IT: "C'&egrave; {who@1} dietro tutto questo!", EN: "There is {who@1} behind all this!", PL:"Za tym wszystkim stoi {who@1}!" },
+                                                    { IT:"{who:capital@1} &egrave; colui che stai cercando.", EN: "{who:capital@1} is the one you are looking for.", PL:"{who:capital@1} to ten, którego szukasz." },
+                                                    { IT:"So chi stai cercando: &egrave; {who@1}.", EN: "I've the who you want: {who@1}.", PL:"Wiem, kogo szukasz: {who@1}." }
                                                 ],
                                                 innocentSelf:[
-                                                    { IT:"Sono innocente!", EN: "I'm innocent!" },
-                                                    { IT:"Non sono stato io!", EN: "It's not my fault!" },
-                                                    { IT:"Non sono il colplevole!", EN: "I'm not the culprit!" },
+                                                    { IT:"Sono innocente!", EN: "I'm innocent!", PL:"Jestem niewinny!" },
+                                                    { IT:"Non sono stato io!", EN: "It's not my fault!", PL:"To nie moja wina!" },
+                                                    { IT:"Non sono il colplevole!", EN: "I'm not the culprit!", PL:"Nie jestem winowajcą!" },
                                                 ],
                                                 innocentOther:[
-                                                    { IT:"{who:capital@1} non &egrave; colpevole!", EN: "{who:capital@1} is not guilty!" },
-                                                    { IT:"{who:capital@1} non ha fatto nulla.", EN: "{who:capital@1} is not at fault." },
-                                                    { IT:"{who:capital@1} non &egrave; quello che stai cercando.", EN: "{who:capital@1} is not your target." },
-                                                    { IT:"Non pu&ograve; essere stato {who@1}.", EN: "It couldn't have been {who@1}." }
+                                                    { IT:"{who:capital@1} non &egrave; colpevole!", EN: "{who:capital@1} is not guilty!", PL:"{who:capital@1} nie jest winny!" },
+                                                    { IT:"{who:capital@1} non ha fatto nulla.", EN: "{who:capital@1} is not at fault.", PL:"{who:capital@1} nie ponosi winy." },
+                                                    { IT:"{who:capital@1} non &egrave; quello che stai cercando.", EN: "{who:capital@1} is not your target.", PL:"{who:capital@1} nie jest tym, kogo szukasz." },
+                                                    { IT:"Non pu&ograve; essere stato {who@1}.", EN: "It couldn't have been {who@1}.", PL:"To nie mógł być {who@1}." }
                                                 ],
                                                 lieOther:[
-                                                    { IT:"{who:capital@1} sta mentendo!", EN: "{who:capital@1} is lying!" },
-                                                    { IT:"{who:capital@1} &egrave; uno sporco bugiardo!", EN: "{who:capital@1} is a dirty liar!" },
-                                                    { IT:"{who:capital@1} non merita fiducia...", EN: "Don't trust {who@1}..." },
-                                                    { IT:"{who:capital@1} dice bugie...", EN: "{who:capital@1} tells lies..." },
+                                                    { IT:"{who:capital@1} sta mentendo!", EN: "{who:capital@1} is lying!", PL:"{who:capital@1} kłamie!" },
+                                                    { IT:"{who:capital@1} &egrave; uno sporco bugiardo!", EN: "{who:capital@1} is a dirty liar!", PL:"{who:capital@1} to podły kłamca!" },
+                                                    { IT:"{who:capital@1} non merita fiducia...", EN: "Don't trust {who@1}...", PL:"Nie ufaj {who@1}..." },
+                                                    { IT:"{who:capital@1} dice bugie...", EN: "{who:capital@1} tells lies...", PL:"{who:capital@1} kłamie..." },
                                                 ],
                                                 trueOther:[
-                                                    { IT:"{who:capital@1} dice la verit&agrave;.", EN: "{who:capital@1} is telling the truth." },
-                                                    { IT:"{who:capital@1} &egrave; sincero.", EN: "{who:capital@1} is sincere." },
-                                                    { IT:"{who:capital@1} non dice bugie.", EN: "{who:capital@1} is not telling lies." }
+                                                    { IT:"{who:capital@1} dice la verit&agrave;.", EN: "{who:capital@1} is telling the truth.", PL:"{who:capital@1} mówi prawdę." },
+                                                    { IT:"{who:capital@1} &egrave; sincero.", EN: "{who:capital@1} is sincere.", PL:"{who:capital@1} jest szczery." },
+                                                    { IT:"{who:capital@1} non dice bugie.", EN: "{who:capital@1} is not telling lies.", PL:"{who:capital@1} nie kłamie." }
                                                 ],
                                                 goodEnding:[
-                                                    { IT:"Gli dei della Giustizia vi sorridono. Avete agito bene. {label.questVictory:capital@0}.", EN: "The gods of Justice smile upon you. You did well. {label.questVictory:capital@0}." },
-                                                    { IT:"Ben fatto, eroi. Anche questa volta avete trionfato e, con voi, la giustizia. {label.questVictory:capital@0}.", EN: "Well done, heroes. You triumphed again and the justice with you. {label.questVictory:capital@0}." },
-                                                    { IT:"Il sacrificio &egrave; stato inevitabile, ma giustizia &egrave; stata fatta. {label.questVictory:capital@0}.", EN: "The sacrifice was inevitable, but justice has been done. {label.questVictory:capital@0}." },
+                                                    { IT:"Gli dei della Giustizia vi sorridono. Avete agito bene. {label.questVictory:capital@0}.", EN: "The gods of Justice smile upon you. You did well. {label.questVictory:capital@0}.", PL:"Bogowie Sprawiedliwości uśmiechają się do was. Dobrze się spisaliście. {label.questVictory:capital@0}." },
+                                                    { IT:"Ben fatto, eroi. Anche questa volta avete trionfato e, con voi, la giustizia. {label.questVictory:capital@0}.", EN: "Well done, heroes. You triumphed again and the justice with you. {label.questVictory:capital@0}.", PL:"Dobra robota, bohaterowie. Znów zwyciężyliście, a wraz z wami sprawiedliwość. {label.questVictory:capital@0}." },
+                                                    { IT:"Il sacrificio &egrave; stato inevitabile, ma giustizia &egrave; stata fatta. {label.questVictory:capital@0}.", EN: "The sacrifice was inevitable, but justice has been done. {label.questVictory:capital@0}.", PL:"Poświęcenie było nieuniknione, ale sprawiedliwości stało się zadość. {label.questVictory:capital@0}." },
                                                 ],
                                                 badEnding:[
-                                                    { IT:"Il Lord si accascia a terra con un grande tonfo ma, dentro di voi, sentite che qualcosa non non va. La Missione termina con la sconfitta.", EN: "The Lord collapses to the ground with a great thud but, inside, you feel that something is wrong. The Mission ends in defeat." },
-                                                    { IT:"Avete preso una decisione e affrontato eroicamente le conseguenze. Ma sar&agrave; stata davvero quella giusta? La Missione termina con la sconfitta.", EN: "You made a decision and heroically faced the consequences. But was it the right one? The Mission ends in defeat." },
-                                                    { IT:"{label.goodEnding}.. o forse no?", EN: "{label.goodEnding}.. or maybe not?" },
+                                                    { IT:"Il Lord si accascia a terra con un grande tonfo ma, dentro di voi, sentite che qualcosa non non va. La Missione termina con la sconfitta.", EN: "The Lord collapses to the ground with a great thud but, inside, you feel that something is wrong. The Mission ends in defeat.", PL:"Władca pada na ziemię z głośnym łoskotem, ale w głębi duszy czujecie, że coś jest nie tak. Misja kończy się porażką." },
+                                                    { IT:"Avete preso una decisione e affrontato eroicamente le conseguenze. Ma sar&agrave; stata davvero quella giusta? La Missione termina con la sconfitta.", EN: "You made a decision and heroically faced the consequences. But was it the right one? The Mission ends in defeat.", PL:"Podjęliście decyzję i bohatersko stawiliście czoła konsekwencjom. Ale czy była słuszna? Misja kończy się porażką." },
+                                                    { IT:"{label.goodEnding}.. o forse no?", EN: "{label.goodEnding}.. or maybe not?", PL:"{label.goodEnding}.. a może jednak nie?" },
                                                 ],
                                                 campaignBadEnding:[
-                                                    { IT:"Il Lord si accascia a terra con un grande tonfo ma, dentro di voi, sentite che qualcosa non non va. La Missione termina con la sconfitta.", EN: "The Lord collapses to the ground with a great thud but, inside, you feel that something is wrong. The Mission ends in defeat." },
-                                                    { IT:"Avete preso una decisione e affrontato eroicamente le conseguenze. Ma sar&agrave; stata davvero quella giusta? La Missione termina con la sconfitta.", EN: "You made a decision and heroically faced the consequences. But was it the right one? The Mission ends in defeat." },
+                                                    { IT:"Il Lord si accascia a terra con un grande tonfo ma, dentro di voi, sentite che qualcosa non non va. La Missione termina con la sconfitta.", EN: "The Lord collapses to the ground with a great thud but, inside, you feel that something is wrong. The Mission ends in defeat.", PL:"Władca pada na ziemię z głośnym łoskotem, ale w głębi duszy czujecie, że coś jest nie tak. Misja kończy się porażką." },
+                                                    { IT:"Avete preso una decisione e affrontato eroicamente le conseguenze. Ma sar&agrave; stata davvero quella giusta? La Missione termina con la sconfitta.", EN: "You made a decision and heroically faced the consequences. But was it the right one? The Mission ends in defeat.", PL:"Podjęliście decyzję i bohatersko stawiliście czoła konsekwencjom. Ale czy była słuszna? Misja kończy się porażką." },
                                                 ],
                                                 crime:[
                                                     {
                                                         IT:[ "L'assassino della regina" ],
-                                                        EN:[ "The queen's assassin" ]
+                                                        EN:[ "The queen's assassin" ],
+                                                        PL:[ "Zabójca królowej" ]
                                                     },{
                                                         IT:[ "Il rapitore del principe" ],
-                                                        EN:[ "The kidnapper of the prince" ]
+                                                        EN:[ "The kidnapper of the prince" ],
+                                                        PL:[ "Porywacz księcia" ]
                                                     },{
                                                         IT:[ "L'assassino del re" ],
-                                                        EN:[ "The king's assassin" ]
+                                                        EN:[ "The king's assassin" ],
+                                                        PL:[ "Zabójca króla" ]
                                                     }
                                                 ],
                                                 escape:[
                                                     {
                                                         IT:[ "&egrave; riuscito a fuggire senza lasciare alcun testimone." ],
-                                                        EN:[ "managed to escape without leaving any witnesses." ]
+                                                        EN:[ "managed to escape without leaving any witnesses." ],
+                                                        PL:[ "zdołał uciec, nie pozostawiając żadnych świadków." ]
                                                     },{
                                                         IT:[ "&egrave; riuscito a sparire senza lasciare alcuna traccia." ],
-                                                        EN:[ "managed to disappear without leaving any trace." ]
+                                                        EN:[ "managed to disappear without leaving any trace." ],
+                                                        PL:[ "zdołał zniknąć, nie pozostawiając żadnego śladu." ]
                                                     },{
                                                         IT:[ "ha colpito e nessuno &egrave; riuscito a vederlo." ],
-                                                        EN:[ "hit and no one could see it." ]
+                                                        EN:[ "hit and no one could see it." ],
+                                                        PL:[ "uderzył i nikt go nie zobaczył." ]
                                                     }
                                                 ],
                                                 advantage:[
                                                     {
                                                         IT:[ "Solo il Signore della Corruzione ed il Signore del Tempo potrebbero trarre vantaggio da questa crisi," ],
-                                                        EN:[ "Only the Corruption Lord and the Time Lord could benefit from this crisis," ]
+                                                        EN:[ "Only the Corruption Lord and the Time Lord could benefit from this crisis," ],
+                                                        PL:[ "Tylko Władca Spaczenia i Władca Czasu mogliby skorzystać na tym kryzysie," ]
                                                     },{
                                                         IT:[ "I maggiori sospettati sono il Signore della Corruzione ed il Signore del Tempo," ],
-                                                        EN:[ "The main suspects are the Corruption Lord and the Time Lord," ]
+                                                        EN:[ "The main suspects are the Corruption Lord and the Time Lord," ],
+                                                        PL:[ "Głównymi podejrzanymi są Władca Spaczenia i Władca Czasu," ]
                                                     },{
                                                         IT:[ "Il Signore della Corruzione ed il Signore del Tempo... possono essere stati solo loro" ],
-                                                        EN:[ "The Corruption Lord and the Time Lord... it could only have been them" ]
+                                                        EN:[ "The Corruption Lord and the Time Lord... it could only have been them" ],
+                                                        PL:[ "Władca Spaczenia i Władca Czasu... to mogli być tylko oni" ]
                                                     }
                                                 ],
                                                 but:[
                                                     {
                                                         IT:[ "ma la situazione politica del regno &egrave; tesa e non possiamo permetterci di commettere errori." ],
-                                                        EN:[ "but the political situation in the kingdom is tense and we cannot afford to make mistakes." ]
+                                                        EN:[ "but the political situation in the kingdom is tense and we cannot afford to make mistakes." ],
+                                                        PL:[ "ale sytuacja polityczna w królestwie jest napięta i nie możemy pozwolić sobie na błędy." ]
                                                     },{
                                                         IT:[ "ma, se accusiamo la persona sbagliata, l'intero regno potrebbe pagarne le conseguenze." ],
-                                                        EN:[ "but, if we accuse the wrong person, the entire kingdom could suffer the consequences." ]
+                                                        EN:[ "but, if we accuse the wrong person, the entire kingdom could suffer the consequences." ],
+                                                        PL:[ "ale jeśli oskarżymy niewłaściwą osobę, całe królestwo może ponieść konsekwencje." ]
                                                     },{
                                                         IT:[ "ma chi sar&agrave; il colpevole? Non possiamo permetterci di sbagliare." ],
-                                                        EN:[ "but who will be the culprit? We cannot afford to make mistakes." ]
+                                                        EN:[ "but who will be the culprit? We cannot afford to make mistakes." ],
+                                                        PL:[ "ale kto okaże się winny? Nie możemy pozwolić sobie na błędy." ]
                                                     }
                                                 ],
                                                 invite:[
                                                     {
                                                         IT:[ "I Signori sono disposti a collaborare e ci hanno invitato" ],
-                                                        EN:[ "The Lords are willing to collaborate and have invited us" ]
+                                                        EN:[ "The Lords are willing to collaborate and have invited us" ],
+                                                        PL:[ "Władcy są gotowi do współpracy i zaprosili nas" ]
                                                     },{
                                                         IT:[ "Inaspettatamente, i Signori ci hanno invitato" ],
-                                                        EN:[ "Unexpectedly, the Lords invited us" ]
+                                                        EN:[ "Unexpectedly, the Lords invited us" ],
+                                                        PL:[ "Niespodziewanie Władcy zaprosili nas" ]
                                                     },{
                                                         IT:[ "Un messaggero ci ha consegnato una lettera sgualcita: i Signori ci attendono" ],
-                                                        EN:[ "A messenger gave us a crumpled letter: the Lords await us" ]
+                                                        EN:[ "A messenger gave us a crumpled letter: the Lords await us" ],
+                                                        PL:[ "Posłaniec wręczył nam pomięty list: Władcy czekają na nas" ]
                                                     }
                                                 ],
                                                 destination:[
                                                     {
                                                         IT:[ "in una remota segreta per parlarne..." ],
-                                                        EN:[ "in a remote dungeon to talk about it..." ]
+                                                        EN:[ "in a remote dungeon to talk about it..." ],
+                                                        PL:[ "w odległym lochu, aby o tym porozmawiać..." ]
                                                     },{
                                                         IT:[ "in un luogo remoto, per poter risolvere la questione..." ],
-                                                        EN:[ "in a remote place, to resolve the issue..." ]
+                                                        EN:[ "in a remote place, to resolve the issue..." ],
+                                                        PL:[ "w odległym miejscu, aby rozwiązać sprawę..." ]
                                                     },{
                                                         IT:[ "in un posto nascosto, per discuterne..." ],
-                                                        EN:[ "in a hidden place, to discuss it..." ]
+                                                        EN:[ "in a hidden place, to discuss it..." ],
+                                                        PL:[ "w ukrytym miejscu, aby to omówić..." ]
                                                     }
                                                 ],
                                                 destinationBut:[
                                                     {
                                                         IT:[ "ma sappiamo bene che il colpevole prover&agrave; ad eliminarci prima che le indagini siano terminate." ],
-                                                        EN:[ "but we know well that the culprit will try to eliminate us before the investigation is finished." ]
+                                                        EN:[ "but we know well that the culprit will try to eliminate us before the investigation is finished." ],
+                                                        PL:[ "ale dobrze wiemy, że winowajca spróbuje nas wyeliminować, zanim śledztwo dobiegnie końca." ]
                                                     },{
                                                         IT:[ "ma il colpevole prover&agrave; a eliminarci molto prima. Ne siamo certi." ],
-                                                        EN:[ "but the culprit will try to eliminate us much sooner. We are certain of it." ]
+                                                        EN:[ "but the culprit will try to eliminate us much sooner. We are certain of it." ],
+                                                        PL:[ "ale winowajca spróbuje nas wyeliminować znacznie wcześniej. Jesteśmy tego pewni." ]
                                                     },{
                                                         IT:[ "ma non sar&agrave; facile. Il colpevole prover&agrave; a farci fuori il prima possibile." ],
-                                                        EN:[ "but it won't be easy. The culprit will try to take us out as soon as possible." ]
+                                                        EN:[ "but it won't be easy. The culprit will try to take us out as soon as possible." ],
+                                                        PL:[ "ale nie będzie łatwo. Winowajca spróbuje nas usunąć najszybciej, jak to możliwe." ]
                                                     }
                                                 ],
                                                 target:[
                                                     {
                                                         IT:[ "Dobbiamo fare in fretta e non commettere errori." ],
-                                                        EN:[ "We have to hurry and not make mistakes." ]
+                                                        EN:[ "We have to hurry and not make mistakes." ],
+                                                        PL:[ "Musimy się spieszyć i nie popełnić błędów." ]
                                                     },{
                                                         IT:[ "Dobbiamo indagare e risolvere la questione. E molto velocemente." ],
-                                                        EN:[ "We need to investigate and resolve this matter. And very quickly." ]
+                                                        EN:[ "We need to investigate and resolve this matter. And very quickly." ],
+                                                        PL:[ "Musimy przeprowadzić śledztwo i rozwiązać tę sprawę. I to bardzo szybko." ]
                                                     },{
                                                         IT:[ "Non abbiamo scelta. Dobbiamo risolvere la questione velocemente." ],
-                                                        EN:[ "We have no choice. We need to resolve this issue quickly." ]
+                                                        EN:[ "We have no choice. We need to resolve this issue quickly." ],
+                                                        PL:[ "Nie mamy wyboru. Musimy szybko rozwiązać tę sprawę." ]
                                                     }
                                                 ],
                                                 bossBeat:BOSSBEAT,
@@ -333,13 +369,16 @@ ModManager.modules.push(function(){
                                     title:[
                                         {
                                             IT:"I Due Signori",
-                                            EN:"The Two Lords"
+                                            EN:"The Two Lords",
+                                            PL:"Dwaj Władcy"
                                         },{
                                             IT:"L'Indagine",
-                                            EN:"The Investigation"
+                                            EN:"The Investigation",
+                                            PL:"Śledztwo"
                                         },{
                                             IT:"Il Colpevole",
-                                            EN:"The Culprit"
+                                            EN:"The Culprit",
+                                            PL:"Winowajca"
                                         }
                                     ],
                                     story:[
@@ -350,7 +389,8 @@ ModManager.modules.push(function(){
                                     objectivesHeader:[
                                         {
                                             IT:"Completate gli obiettivi nell'ordine indicato:",
-                                            EN:"Complete the objectives in order:"
+                                            EN:"Complete the objectives in order:",
+                                            PL:"Wykonaj cele w podanej kolejności:"
                                         }
                                     ],
                                     challenges:[
@@ -365,13 +405,15 @@ ModManager.modules.push(function(){
                                                 name:[
                                                     {
                                                         IT:"Investigazione",
-                                                        EN:"Investigate"
+                                                        EN:"Investigate",
+                                                        PL:"Zbadaj"
                                                     }
                                                 ],
                                                 summary:[
                                                     {
                                                         IT:"Interrogare almeno un Signore",
-                                                        EN:"Interview at least one Lord"
+                                                        EN:"Interview at least one Lord",
+                                                        PL:"Przesłuchaj co najmniej jednego Władcę"
                                                     }
                                                 ]
                                             }
@@ -381,13 +423,15 @@ ModManager.modules.push(function(){
                                                 name:[
                                                     {
                                                         IT:"Punizione",
-                                                        EN:"Punish"
+                                                        EN:"Punish",
+                                                        PL:"Ukarz"
                                                     }
                                                 ],
                                                 summary:[
                                                     {
                                                         IT:"Accusare un Signore ed eliminalo",
-                                                        EN:"Accuse a Lord and eliminate it"
+                                                        EN:"Accuse a Lord and eliminate it",
+                                                        PL:"Oskarż Władcę i wyeliminuj go"
                                                     }
                                                 ]
                                             }
@@ -397,13 +441,15 @@ ModManager.modules.push(function(){
                                                 name:[
                                                     {
                                                         IT:"Il Momento della Verit&agrave;",
-                                                        EN:"Time of the Truth"
+                                                        EN:"Time of the Truth",
+                                                        PL:"Chwila Prawdy"
                                                     }
                                                 ],
                                                 summary:[
                                                     {
                                                         IT:"Leggere l'epilogo",
-                                                        EN:"Read the epilogue"
+                                                        EN:"Read the epilogue",
+                                                        PL:"Przeczytaj epilog"
                                                     }
                                                 ]
                                             }
@@ -413,19 +459,22 @@ ModManager.modules.push(function(){
                                                 name:[
                                                     {
                                                         IT:"Preparazione Speciale",
-                                                        EN:"Special Preparation"
+                                                        EN:"Special Preparation",
+                                                        PL:"Przygotowanie Specjalne"
                                                     }
                                                 ],
                                                 explanation:[
                                                     {
                                                         IT:"Sulla mappa, sposta i segnalini Tempo {symbol.timeToken} e i segnalini Corruzione {symbol.corruptionToken} sopra i segnalini Obiettivo nella stessa Zona.<p>Pesca 1 Mostro Errante di Livello 5, mettilo da parte e aggiungi un segnalino Corruzione {symbol.corruptionToken} su di esso: questo &egrave; il Signore della Corruzione. Pesca un altro Mostro Errante di livello 5, mettilo da parte e aggiungi un segnalino Tempo {symbol.timeToken} su di esso: questo &egrave; il Signore del Tempo. Quindi, rimuovi dal gioco tutte le carte corrispondenti ai 2 Signori nei mazzi dei Mostri Erranti.</p>",
-                                                        EN:"On the map, move the Time tokens {symbol.timeToken} and the Corruption tokens {symbol.corruptionToken} on top of the Objective tokens in the same Zone.<p>Draw 1 Level 5 Roaming Monster, set it apart, and add a Corruption token {symbol.corruptionToken} on it: this is the Corruption Lord. Draw another Level 5 Roaming Monster, set it apart, and add a Time token {symbol.timeToken} on it: this is the Time Lord. Then, remove from the game all of the cards matching the 2 Lords from the Roaming Monster decks.</p>"
+                                                        EN:"On the map, move the Time tokens {symbol.timeToken} and the Corruption tokens {symbol.corruptionToken} on top of the Objective tokens in the same Zone.<p>Draw 1 Level 5 Roaming Monster, set it apart, and add a Corruption token {symbol.corruptionToken} on it: this is the Corruption Lord. Draw another Level 5 Roaming Monster, set it apart, and add a Time token {symbol.timeToken} on it: this is the Time Lord. Then, remove from the game all of the cards matching the 2 Lords from the Roaming Monster decks.</p>",
+                                                        PL:"Na mapie przesuń żetony Czasu {symbol.timeToken} i żetony Spaczenia {symbol.corruptionToken} na żetony Celu w tej samej Strefie.<p>Dobierz 1 Grasującego Potwora poziomu 5, odłóż go na bok i dodaj do niego żeton Spaczenia {symbol.corruptionToken}: to jest Władca Spaczenia. Dobierz kolejnego Grasującego Potwora poziomu 5, odłóż go na bok i dodaj do niego żeton Czasu {symbol.timeToken}: to jest Władca Czasu. Następnie usuń z gry wszystkie karty odpowiadające 2 Władcom z talii Grasujących Potworów.</p>"
                                                     }
                                                 ],
                                                 campaignExplanation:[
                                                     {
                                                         IT:"Sulla mappa, sposta i segnalini Tempo {symbol.timeToken} e i segnalini Corruzione {symbol.corruptionToken} sopra i segnalini Obiettivo nella stessa Zona.<p>Pesca {label.campaignBoss@0}, mettilo da parte e aggiungi un segnalino Corruzione {symbol.corruptionToken} su di esso: questo &egrave; il Signore della Corruzione. Pesca un altro Mostro Errante dallo stesso mazzo, mettilo da parte e aggiungi un segnalino Tempo {symbol.timeToken} su di esso: questo &egrave; il Signore del Tempo. Quindi, rimuovi dalla partita tutte le carte corrispondenti ai 2 Signori nei mazzi dei Mostri Erranti.</p>",
-                                                        EN:"On the map, move the Time tokens {symbol.timeToken} and the Corruption tokens {symbol.corruptionToken} on top of the Objective tokens in the same Zone.<p>Draw {label.campaignBoss@0}, set it apart, and add a Corruption token {symbol.corruptionToken} on it: this is the Corruption Lord. Draw another Roaming Monster from the same deck, set it apart, and add a Time token {symbol.timeToken} on it: this is the Time Lord. Then, remove from the game all of the cards matching the 2 Lords from the Roaming Monster decks.</p>"
+                                                        EN:"On the map, move the Time tokens {symbol.timeToken} and the Corruption tokens {symbol.corruptionToken} on top of the Objective tokens in the same Zone.<p>Draw {label.campaignBoss@0}, set it apart, and add a Corruption token {symbol.corruptionToken} on it: this is the Corruption Lord. Draw another Roaming Monster from the same deck, set it apart, and add a Time token {symbol.timeToken} on it: this is the Time Lord. Then, remove from the game all of the cards matching the 2 Lords from the Roaming Monster decks.</p>",
+                                                        PL:"Na mapie przesuń żetony Czasu {symbol.timeToken} i żetony Spaczenia {symbol.corruptionToken} na żetony Celu w tej samej Strefie.<p>Dobierz {label.campaignBoss@0}, odłóż go na bok i dodaj do niego żeton Spaczenia {symbol.corruptionToken}: to jest Władca Spaczenia. Dobierz kolejnego Grasującego Potwora z tej samej talii, odłóż go na bok i dodaj do niego żeton Czasu {symbol.timeToken}: to jest Władca Czasu. Następnie usuń z gry wszystkie karty odpowiadające 2 Władcom z talii Grasujących Potworów.</p>"
                                                     }
                                                 ]
                                             }
@@ -435,13 +484,15 @@ ModManager.modules.push(function(){
                                                 name:[
                                                     {
                                                         IT:"I Due Signori",
-                                                        EN:"The Two Lords"
+                                                        EN:"The Two Lords",
+                                                        PL:"Dwaj Władcy"
                                                     }
                                                 ],
                                                 explanation:[
                                                     {
                                                         IT:"In questo dungeon si trovano il Signore della Corruzione, contrassegnato dal segnalino Obiettivo colorato con un segnalino Corruzione {symbol.corruptionToken} su di esso, e il Signore del Tempo, contrassegnato dal segnalino Obiettivo colorato con un segnalino Tempo {symbol.timeToken} su di esso. Gli eroi potranno interagire con i Signori, interrogandoli o accusandoli <i>(Vedi sotto)</i>.",
-                                                        EN:"In this dungeon, there are the Corruption Lord, marked by the colored Objective token with a Corruption token {symbol.corruptionToken} on it, and the Time Lord, marked by the colored Objective token with a Time token {symbol.timeToken} on it. The heroes will be able to interact with the Lords, interrogating them or accusing them <i>(See below)</i>."
+                                                        EN:"In this dungeon, there are the Corruption Lord, marked by the colored Objective token with a Corruption token {symbol.corruptionToken} on it, and the Time Lord, marked by the colored Objective token with a Time token {symbol.timeToken} on it. The heroes will be able to interact with the Lords, interrogating them or accusing them <i>(See below)</i>.",
+                                                        PL:"W tym lochu znajdują się Władca Spaczenia, oznaczony kolorowym żetonem Celu z żetonem Spaczenia {symbol.corruptionToken} na nim, oraz Władca Czasu, oznaczony kolorowym żetonem Celu z żetonem Czasu {symbol.timeToken} na nim. Bohaterowie będą mogli wchodzić w interakcje z Władcami, przesłuchując ich lub oskarżając <i>(Patrz poniżej)</i>."
                                                     }
                                                 ]
                                             }
@@ -451,13 +502,15 @@ ModManager.modules.push(function(){
                                                 name:[
                                                     {
                                                         IT:"I Fedeli Servitori",
-                                                        EN:"The Faithful Servants"
+                                                        EN:"The Faithful Servants",
+                                                        PL:"Wierni Słudzy"
                                                     }
                                                 ],
                                                 explanation:[
                                                     {
                                                         IT:"In questo dungeon si trovano anche i Servitori dei Signori: il Servitore della Corruzione, contrassegnato dal segnalino Obiettivo grigio con un segnalino Corruzione {symbol.corruptionToken} su di esso, e il Servitore del Tempo, contrassegnato dal segnalino Obiettivo grigio con un segnalino Tempo {symbol.timeToken} su di esso. Gli eroi potranno interagire i Servitori per interrogarli.",
-                                                        EN:"In this dungeon there also are the Lord's Servants: the Corruption Servant, marked by the gray Objective token with a Corruption token {symbol.corruptionToken} on it, and the Time Servant, marked by the gray Objective token with a Time token {symbol.timeToken} on it. The heroes will be able to interact with Servants to interrogate them."
+                                                        EN:"In this dungeon there also are the Lord's Servants: the Corruption Servant, marked by the gray Objective token with a Corruption token {symbol.corruptionToken} on it, and the Time Servant, marked by the gray Objective token with a Time token {symbol.timeToken} on it. The heroes will be able to interact with Servants to interrogate them.",
+                                                        PL:"W tym lochu znajdują się również Słudzy Władców: Sługa Spaczenia, oznaczony szarym żetonem Celu z żetonem Spaczenia {symbol.corruptionToken} na nim, oraz Sługa Czasu, oznaczony szarym żetonem Celu z żetonem Czasu {symbol.timeToken} na nim. Bohaterowie będą mogli wchodzić w interakcje ze Sługami, aby ich przesłuchać."
                                                     }
                                                 ]
                                             }
@@ -467,7 +520,8 @@ ModManager.modules.push(function(){
                                                  name:[
                                                      {
                                                         IT:"L'Interrogatorio",
-                                                        EN:"The Interrogation"
+                                                        EN:"The Interrogation",
+                                                        PL:"Przesłuchanie"
                                                      }
                                                  ],
                                                  explanation:[
@@ -481,7 +535,12 @@ ModManager.modules.push(function(){
                                                          "<p><b>The Corruption Lord (colored Objective token +{symbol.corruptionToken}) says:</b> <span class='hiddentext'>\"{testimony.corruptionLord}\"</p></span>"+
                                                          "<p><b>The Corruption Servant (gray Objective token +{symbol.corruptionToken}) says:</b> <span class='hiddentext'>\"{testimony.corruptionLordServant}\"</p></span>"+
                                                          "<p><b>The Time Lord (colored Objective token with +{symbol.timeToken}) says:</b> <span class='hiddentext'>\"{testimony.timeLord}\"</p></span>"+
-                                                         "<p><b>The Time Servant (gray Objective token with +{symbol.timeToken}) says:</b> <span class='hiddentext'>\"{testimony.timeLordServant}\"</p></span>"
+                                                         "<p><b>The Time Servant (gray Objective token with +{symbol.timeToken}) says:</b> <span class='hiddentext'>\"{testimony.timeLordServant}\"</p></span>",
+                                                         PL:"Dowolny Bohater w tej samej Strefie co postać (szary lub kolorowy żeton Celu) może wydać 1 akcję, aby ją przesłuchać. <span class='displayonly'>Aby przeczytać jej zeznanie, zaznacz ukryty tekst poniżej, by go odsłonić.</span><span class='printonly'>Następnie Mistrz czyta odpowiedni tekst:</span>"+
+                                                         "<p><b>Władca Spaczenia (kolorowy żeton Celu +{symbol.corruptionToken}) mówi:</b> <span class='hiddentext'>\"{testimony.corruptionLord}\"</p></span>"+
+                                                         "<p><b>Sługa Spaczenia (szary żeton Celu +{symbol.corruptionToken}) mówi:</b> <span class='hiddentext'>\"{testimony.corruptionLordServant}\"</p></span>"+
+                                                         "<p><b>Władca Czasu (kolorowy żeton Celu z +{symbol.timeToken}) mówi:</b> <span class='hiddentext'>\"{testimony.timeLord}\"</p></span>"+
+                                                         "<p><b>Sługa Czasu (szary żeton Celu z +{symbol.timeToken}) mówi:</b> <span class='hiddentext'>\"{testimony.timeLordServant}\"</p></span>"
                                                     }
                                                  ]
                                              }
@@ -491,13 +550,15 @@ ModManager.modules.push(function(){
                                                  name:[
                                                      {
                                                         IT:"L'Accusa",
-                                                        EN:"The Accusation"
+                                                        EN:"The Accusation",
+                                                        PL:"Oskarżenie"
                                                      }
                                                  ],
                                                  explanation:[
                                                     {
                                                         IT:"Qualsiasi eroe nella stessa Zona di un Signore (un segnalino Obiettivo colorato) pu&ograve; spendere 1 azione per accusarlo. Genera su quella zona il Mostro Errante messo a parte durante la preparazione con il segnalino Tempo/Corruzione corrispondente: i Signori sono molto orgogliosi e, una volta accusati, combatteranno fino alla morte! Rimuovi tutti i segnalini Obiettivo dalla mappa, compresi i segnalini Tempo e Corruzione sopra di essi, e scarta l'altro Mostro Errante messo da parte durante la preparazione.",
-                                                        EN:"Any hero in the same Zone of a Lord (a colored Objective token) can spend 1 action to accuse it. Spawn on that Zone the Roaming Monster you set apart during preparation with the matching Time/Corruption token: the Lords are very proud and, once accused, they will fight to the death! Remove all of the Objective tokens from the map, including the Time and Corruption tokens on top of them, and discard the other Roaming Monster you set apart during preparation."
+                                                        EN:"Any hero in the same Zone of a Lord (a colored Objective token) can spend 1 action to accuse it. Spawn on that Zone the Roaming Monster you set apart during preparation with the matching Time/Corruption token: the Lords are very proud and, once accused, they will fight to the death! Remove all of the Objective tokens from the map, including the Time and Corruption tokens on top of them, and discard the other Roaming Monster you set apart during preparation.",
+                                                        PL:"Dowolny Bohater w tej samej Strefie co Władca (kolorowy żeton Celu) może wydać 1 akcję, aby go oskarżyć. Umieść w tej Strefie Grasującego Potwora odłożonego na bok podczas przygotowania z odpowiadającym mu żetonem Czasu/Spaczenia: Władcy są bardzo dumni i po oskarżeniu będą walczyć do śmierci! Usuń z mapy wszystkie żetony Celu, w tym leżące na nich żetony Czasu i Spaczenia, i odrzuć drugiego Grasującego Potwora odłożonego na bok podczas przygotowania."
                                                     }
                                                  ]
                                              }
@@ -507,7 +568,8 @@ ModManager.modules.push(function(){
                                                  name:[
                                                     {
                                                         IT:"Epilogo",
-                                                        EN:"Epilogue"
+                                                        EN:"Epilogue",
+                                                        PL:"Epilog"
                                                     }
                                                  ],
                                                  explanation:[
@@ -517,7 +579,10 @@ ModManager.modules.push(function(){
                                                         "<p><b>Se hai eliminato il Signore del Tempo {symbol.timeToken}, <span class='displayonly'>seleziona e leggi questo testo:</span><span class='printonly'>il Master legge questo testo:</span></b> <span class='hiddentext'>{ending.timeLord}</span></p>",
                                                         EN:"After eliminating the accused Lord, the Mission ends."+
                                                         "<p><b>If you eliminated the Corruption Lord {symbol.corruptionToken}, <span class='displayonly'>select and read this text:</span><span class='printonly'>the Master read this text:</b> <span class='hiddentext'>{ending.corruptionLord}</span></p>"+
-                                                        "<p><b>If you eliminated the Time Lord {symbol.timeToken}, <span class='displayonly'>select and read this text:</span><span class='printonly'>the Master read this text:</b> <span class='hiddentext'>{ending.timeLord}</span></p>"
+                                                        "<p><b>If you eliminated the Time Lord {symbol.timeToken}, <span class='displayonly'>select and read this text:</span><span class='printonly'>the Master read this text:</b> <span class='hiddentext'>{ending.timeLord}</span></p>",
+                                                        PL:"Po wyeliminowaniu oskarżonego Władcy Misja się kończy."+
+                                                        "<p><b>Jeśli wyeliminowałeś Władcę Spaczenia {symbol.corruptionToken}, <span class='displayonly'>zaznacz i przeczytaj ten tekst:</span><span class='printonly'>Mistrz czyta ten tekst:</b> <span class='hiddentext'>{ending.corruptionLord}</span></p>"+
+                                                        "<p><b>Jeśli wyeliminowałeś Władcę Czasu {symbol.timeToken}, <span class='displayonly'>zaznacz i przeczytaj ten tekst:</span><span class='printonly'>Mistrz czyta ten tekst:</b> <span class='hiddentext'>{ending.timeLord}</span></p>"
                                                     }
                                                  ]
                                              }
@@ -556,10 +621,12 @@ ModManager.modules.push(function(){
                                                 name:{
                                                     IT:"Sconfiggere {boss.bossBadName@0}",
                                                     EN:"Defeat {boss.bossBadName@0}",
+                                                    PL:"Pokonaj {boss.bossBadName@0}",
                                                 },
                                                 summary:{
                                                     IT:"Elimina {boss.bossBadName@0}, il mandante",
-                                                    EN:"Eliminate {boss.bossBadName@0}, the instigator"
+                                                    EN:"Eliminate {boss.bossBadName@0}, the instigator",
+                                                    PL:"Wyeliminuj {boss.bossBadName@0}, mocodawcę"
                                                 }
                                             }
                                         ],
@@ -595,11 +662,13 @@ ModManager.modules.push(function(){
                                 classNames:[ "printOnly" ],
                                 name:{
                                     IT:"Solo Digitale",
-                                    EN:"Digital Only"
+                                    EN:"Digital Only",
+                                    PL:"Tylko Cyfrowo"
                                 },
                                 explanation:{
                                     IT:"Questa Missione &egrave; stata pensata per essere giocata unicamente nella sua versione digitale. Puoi comunque giocarla nella sua versione cartacea ma assicurati che sia letta via via da qualcuno che non partecipa alla partita e che ne mantenga i segreti.",
-                                    EN:"This Mission is was designed to be played only in its digital version. You can still play it in its paper version but make sure it is read gradually by someone not participating in the game and who keeps its secrets."
+                                    EN:"This Mission is was designed to be played only in its digital version. You can still play it in its paper version but make sure it is read gradually by someone not participating in the game and who keeps its secrets.",
+                                    PL:"Ta Misja została zaprojektowana tak, aby grać w nią wyłącznie w wersji cyfrowej. Możesz mimo to zagrać w wersji papierowej, ale upewnij się, że jest czytana stopniowo przez osobę nieuczestniczącą w rozgrywce, która zachowa jej sekrety."
                                 }
                             }
                         ]
@@ -613,17 +682,20 @@ ModManager.modules.push(function(){
                             forMaps:[2],
                             type:"massiveRandomness",
                             objective:{
-                                EN:"Fight the Massive Randomness."
+                                EN:"Fight the Massive Randomness.",
+                                PL:"Zmierz się z Massive Randomness."
                             },
                             variants:{
-                                EN:"With randomized objectives."
+                                EN:"With randomized objectives.",
+                                PL:"Z losowymi celami."
                             },
                             name:{
                                 EN:"The Massive Randomness"
                             },
                             by:{
                                 IT:"Di KesieV",
-                                EN:"By KesieV"
+                                EN:"By KesieV",
+                                PL:"Autorstwa KesieV"
                             },
                             suggestedTilesCount:4,
                             code:{
@@ -685,28 +757,35 @@ ModManager.modules.push(function(){
                                                 welcome:[
                                                     {
                                                         IT: "Eccomi.",
-                                                        EN: "Here I am."
+                                                        EN: "Here I am.",
+                                                        PL: "Oto jestem."
                                                     },{
                                                         IT: "Preparati a soccombere, mortale!",
-                                                        EN: "Prepare to succumb, mortal!"
+                                                        EN: "Prepare to succumb, mortal!",
+                                                        PL: "Przygotuj się na klęskę, śmiertelniku!"
                                                     },{
                                                         IT: "Siamo arrivati alla fine, dunque.",
-                                                        EN: "We have reached the end, then."
+                                                        EN: "We have reached the end, then.",
+                                                        PL: "A więc dotarliśmy do końca."
                                                     }
                                                 ],
                                                 tokens:[
                                                     {
                                                         IT:[ "il segnalino Corruzione {symbol.corruptionToken}", "sulla Zona del segnalino Corruzione {symbol.corruptionToken}" ],
-                                                        EN:[ "the Corruption token {symbol.corruptionToken}", "on the Corruption token {symbol.corruptionToken} Zone" ]
+                                                        EN:[ "the Corruption token {symbol.corruptionToken}", "on the Corruption token {symbol.corruptionToken} Zone" ],
+                                                        PL:[ "żeton Spaczenia {symbol.corruptionToken}", "w Strefie żetonu Spaczenia {symbol.corruptionToken}" ]
                                                     },{
                                                         IT:[ "il segnalino Tempo {symbol.timeToken}", "sulla Zona del segnalino Tempo {symbol.timeToken}" ],
-                                                        EN:[ "the Time token {symbol.timeToken}", "on the Time token {symbol.timeToken} Zone"]
+                                                        EN:[ "the Time token {symbol.timeToken}", "on the Time token {symbol.timeToken} Zone"],
+                                                        PL:[ "żeton Czasu {symbol.timeToken}", "w Strefie żetonu Czasu {symbol.timeToken}" ]
                                                     },{
                                                         IT:[ "il segnalino Obiettivo colorato", "sulla Zona del segnalino Obiettivo colorato" ],
-                                                        EN:[ "the colored Objective token" , "on the colored Objective token Zone" ]
+                                                        EN:[ "the colored Objective token" , "on the colored Objective token Zone" ],
+                                                        PL:[ "kolorowy żeton Celu", "w Strefie kolorowego żetonu Celu" ]
                                                     },{
                                                         IT:[ "il segnalino Obiettivo grigio", "sulla Zona del segnalino Obiettivo grigio" ],
-                                                        EN:[ "the grey Objective token", "on the grey Objective token Zone" ]
+                                                        EN:[ "the grey Objective token", "on the grey Objective token Zone" ],
+                                                        PL:[ "szary żeton Celu", "w Strefie szarego żetonu Celu" ]
                                                     }
                                                 ],
                                                 orders:[
@@ -715,64 +794,80 @@ ModManager.modules.push(function(){
                                                 ordersElemental:[
                                                     {
                                                         IT:[ "Tutti gli Eroi ricevono 1 {symbol.frostToken}." ],
-                                                        EN:[ "All Heroes receive 1 {symbol.frostToken}." ]
+                                                        EN:[ "All Heroes receive 1 {symbol.frostToken}." ],
+                                                        PL:[ "Wszyscy Bohaterowie otrzymują 1 {symbol.frostToken}." ]
                                                     },{
                                                         IT:[ "Tutti gli Eroi ricevono 1 {symbol.fireToken}." ],
-                                                        EN:[ "All Heroes receive 1 {symbol.fireToken}." ]
+                                                        EN:[ "All Heroes receive 1 {symbol.fireToken}." ],
+                                                        PL:[ "Wszyscy Bohaterowie otrzymują 1 {symbol.fireToken}." ]
                                                     },{
                                                         IT:[ "Tira il dado a 6 facce.<ul><li><b>Se esce 1-3:</b> tutti gli Eroi ricevono 1 {symbol.frostToken}.</li><li><b>Se esce 4-6:</b> tutti gli Eroi ricevono 1 {symbol.fireToken}.</li></ul>" ],
-                                                        EN:[ "Roll the 6-sided dice.<ul><li><b>If 1-3 is rolled:</b> all Heroes receive 1 {symbol.frostToken}.</li><li><b>If 4-6 is rolled:</b> all Heroes receive 1 {symbol.fireToken}.</li></ul>"]
+                                                        EN:[ "Roll the 6-sided dice.<ul><li><b>If 1-3 is rolled:</b> all Heroes receive 1 {symbol.frostToken}.</li><li><b>If 4-6 is rolled:</b> all Heroes receive 1 {symbol.fireToken}.</li></ul>"],
+                                                        PL:[ "Rzuć kością 6-ścienną.<ul><li><b>Jeśli wypadnie 1-3:</b> wszyscy Bohaterowie otrzymują 1 {symbol.frostToken}.</li><li><b>Jeśli wypadnie 4-6:</b> wszyscy Bohaterowie otrzymują 1 {symbol.fireToken}.</li></ul>"]
                                                     }
                                                 ],
                                                 ordersSpawners:[
                                                     {
                                                         IT:[ "Genera un Mostro Errante in questa Zona." ],
-                                                        EN:[ "Spawn a Roaming Monster in this Zone."]
+                                                        EN:[ "Spawn a Roaming Monster in this Zone."],
+                                                        PL:[ "Umieść Grasującego Potwora w tej Strefie."]
                                                     },{
                                                         IT:[ "Genera un'orda in questa Zona." ],
-                                                        EN:[ "Spawn a mob in this Zone."]
+                                                        EN:[ "Spawn a mob in this Zone."],
+                                                        PL:[ "Umieść Zgraję w tej Strefie."]
                                                     },{
                                                         IT:[ "Tira il dado a 6 facce.<ul><li><b>Se esce 1-3:</b> genera un Mostro Errante in questa Zona.</li><li><b>Se esce 4-6:</b> genera un'Orda in questa Zona.</li></ul>" ],
-                                                        EN:[ "Roll the 6-sided dice.<ul><li><b>If 1-3 is rolled:</b> spawn a Roaming Monster in this Zone</li><li><b>If 4-6 is rolled:</b> spawn a mob in this Zone</li></ul>"]
+                                                        EN:[ "Roll the 6-sided dice.<ul><li><b>If 1-3 is rolled:</b> spawn a Roaming Monster in this Zone</li><li><b>If 4-6 is rolled:</b> spawn a mob in this Zone</li></ul>"],
+                                                        PL:[ "Rzuć kością 6-ścienną.<ul><li><b>Jeśli wypadnie 1-3:</b> umieść Grasującego Potwora w tej Strefie</li><li><b>Jeśli wypadnie 4-6:</b> umieść Zgraję w tej Strefie</li></ul>"]
                                                     }
                                                 ],
                                                 ordersTurnModifiers:[
                                                     {
                                                         IT:[ "Il turno dell'Eroe termina." ],
-                                                        EN:[ "The Hero Turn ends."]
+                                                        EN:[ "The Hero Turn ends."],
+                                                        PL:[ "Tura Bohatera się kończy."]
                                                     },{
                                                         IT:[ "L'Eroe pu&ograve; effettuare un'azione extra." ],
-                                                        EN:[ "The Hero may perform an extra action."]
+                                                        EN:[ "The Hero may perform an extra action."],
+                                                        PL:[ "Bohater może wykonać dodatkową akcję."]
                                                     }
                                                 ],
                                                 ordersAdvantages:[
                                                     {
                                                         IT:[ "Poi rimuovere un qualsiasi gregario da un'orda sulla mappa senza guadagnare alcun PE." ],
-                                                        EN:[ "You may remove 1 minion from a mob on the map without gaining any XP."]
+                                                        EN:[ "You may remove 1 minion from a mob on the map without gaining any XP."],
+                                                        PL:[ "Możesz usunąć 1 poplecznika ze Zgrai na mapie bez zdobywania PD."]
                                                     },{
                                                         IT:[ "Tutti gli Eroi guadagnano 2 PV." ],
-                                                        EN:[ "All Heroes gain 2 HP."]
+                                                        EN:[ "All Heroes gain 2 HP."],
+                                                        PL:[ "Wszyscy Bohaterowie zyskują 2 PŻ."]
                                                     },{
                                                         IT:[ "Tutti gli Eroi guadagnano 2 PE." ],
-                                                        EN:[ "All Heroes gain 2 XP."]
+                                                        EN:[ "All Heroes gain 2 XP."],
+                                                        PL:[ "Wszyscy Bohaterowie zyskują 2 PD."]
                                                     },{
                                                         IT:[ "Tutti gli Eroi guadagnano 2 Mana." ],
-                                                        EN:[ "All Heroes gain 2 Mana."]
+                                                        EN:[ "All Heroes gain 2 Mana."],
+                                                        PL:[ "Wszyscy Bohaterowie zyskują 2 Many."]
                                                     },{
                                                         IT:[ "Tira il dado a 6 facce.<ul><li><b>Se esce 1-3:</b> tutti gli Eroi guadagnano 2 Mana</li><li><b>Se esce 4-6:</b> tutti gli Eroi guadagnano 2 PV</li></ul>" ],
-                                                        EN:[ "Roll the 6-sided dice.<ul><li><b>If 1-3 is rolled:</b> all Heroes gain 2 Mana</li><li><b>If 4-6 is rolled:</b> all Heroes gain 2 HP</li></ul>"]
+                                                        EN:[ "Roll the 6-sided dice.<ul><li><b>If 1-3 is rolled:</b> all Heroes gain 2 Mana</li><li><b>If 4-6 is rolled:</b> all Heroes gain 2 HP</li></ul>"],
+                                                        PL:[ "Rzuć kością 6-ścienną.<ul><li><b>Jeśli wypadnie 1-3:</b> wszyscy Bohaterowie zyskują 2 Many</li><li><b>Jeśli wypadnie 4-6:</b> wszyscy Bohaterowie zyskują 2 PŻ</li></ul>"]
                                                     }
                                                 ],
                                                 ordersNothing:[
                                                     {
                                                         IT:[ "<i>Continua pure, mio piccolo Eroe.</i>" ],
-                                                        EN:[ "<i>Go on, my little Hero.</i>" ]
+                                                        EN:[ "<i>Go on, my little Hero.</i>" ],
+                                                        PL:[ "<i>Kontynuuj, mój mały Bohaterze.</i>" ]
                                                     },{
                                                         IT:[ "<i>Ben fatto. Ben fatto.</i>" ],
-                                                        EN:[ "<i>Well done. Well done.</i>" ]
+                                                        EN:[ "<i>Well done. Well done.</i>" ],
+                                                        PL:[ "<i>Dobra robota. Dobra robota.</i>" ]
                                                     },{
                                                         IT:[ "<i>Ora puoi andare, piccoletto.</i>" ],
-                                                        EN:[ "<i>You can go now, little guy.</i>" ]
+                                                        EN:[ "<i>You can go now, little guy.</i>" ],
+                                                        PL:[ "<i>Możesz już iść, maluchu.</i>" ]
                                                     }
                                                 ],
                                                 massiveRandomnessExplanation:[
@@ -801,6 +896,18 @@ ModManager.modules.push(function(){
                                                         "<li><b>If 5-6 is rolled:</b> remove the current Incarnation of Chaos miniature from the map, replace it with that of the third Roaming Monster among the Incarnations of Chaos, and leave the die on its card</b></li>"+
                                                         "</ul>"+
                                                         "When one of the Incarnations of Chaos is defeated, reveal and read the Epilogue.</span>",
+                                                        PL:"<ul>"+
+                                                        "<li><b>Jeśli wypadnie 1-2:</b> przyzwij pierwszego Grasującego Potwora spośród Wcieleń Chaosu {token.order4@1} i pozostaw kość na jego karcie</li>"+
+                                                        "<li><b>Jeśli wypadnie 3-4:</b> przyzwij drugiego Grasującego Potwora spośród Wcieleń Chaosu {token.order4@1} i pozostaw kość na jego karcie</li>"+
+                                                        "<li><b>Jeśli wypadnie 5-6:</b> przyzwij trzeciego Grasującego Potwora spośród Wcieleń Chaosu {token.order4@1} i pozostaw kość na jego karcie</li>"+
+                                                        "</ul>"+
+                                                        "Na koniec usuń {token.order4@0}.<p>Kość 6-ścienna zawsze wskazuje obecne Wcielenie Chaosu w grze, z którym mogą zmierzyć się Bohaterowie. Wcielenia Chaosu liczą jednego gracza mniej przy obliczaniu całkowitego Zdrowia (minimum 1 gracz) oraz gromadzą i rozpatrują każdy żeton na swojej karcie indywidualnie (w tym żetony Mrozu {symbol.frostToken}, Ognia {symbol.fireToken} i Zdrowia).</p>"+
+                                                        "<p>Przed rozpoczęciem każdej Fazy Bohaterów, jeśli figurka obecnego Wcielenia Chaosu znajduje się na mapie, rzuć kością 6-ścienną:</p><ul>"+
+                                                        "<li><b>Jeśli wypadnie 1-2:</b> usuń z mapy figurkę obecnego Wcielenia Chaosu, zastąp ją figurką pierwszego Grasującego Potwora spośród Wcieleń Chaosu i pozostaw kość na jego karcie</b></li>"+
+                                                        "<li><b>Jeśli wypadnie 3-4:</b> usuń z mapy figurkę obecnego Wcielenia Chaosu, zastąp ją figurką drugiego Grasującego Potwora spośród Wcieleń Chaosu i pozostaw kość na jego karcie</b></li>"+
+                                                        "<li><b>Jeśli wypadnie 5-6:</b> usuń z mapy figurkę obecnego Wcielenia Chaosu, zastąp ją figurką trzeciego Grasującego Potwora spośród Wcieleń Chaosu i pozostaw kość na jego karcie</b></li>"+
+                                                        "</ul>"+
+                                                        "Gdy którekolwiek z Wcieleń Chaosu zostanie pokonane, odsłoń i przeczytaj Epilog.</span>",
                                                      }
                                                 ],
                                                 credits:[
@@ -816,7 +923,13 @@ ModManager.modules.push(function(){
                                                          "<p class='credits'>Thanks to Alex Olteanu and Marco Portugal for designing that tabletop Diablo-esque experience I needed for long time!</p>"+
                                                          "<p class='credits'>Thanks to {label.thankDungeonSkills} for creating the <a target=_blank href='https://boardgamegeek.com/filepage/245223/dungeon-skills-challenge'>Dungeon Skills Challenge</a> module.</p>"+
                                                          "<p class='credits'><b>Thanks for sharing their ideas to:</b> {label.thankIdeas}</p>"+
-                                                         "<p class='credits'><b>Thanks to:</b> {label.thank}</p>"
+                                                         "<p class='credits'><b>Thanks to:</b> {label.thank}</p>",
+                                                         PL:"<p class='credits'>Dziękujemy za grę w <b>Massive Randomness 2</b><br>Losowy generator przygód do Massive Darkness 2!</p>"+
+                                                         "<p class='credits'><b>Autor:</b> {label.creditsBy}</p>"+
+                                                         "<p class='credits'>Podziękowania dla Alexa Olteanu i Marca Portugala za zaprojektowanie tego planszowego doświadczenia w stylu Diablo, którego potrzebowałem od dawna!</p>"+
+                                                         "<p class='credits'>Podziękowania dla {label.thankDungeonSkills} za stworzenie modułu <a target=_blank href='https://boardgamegeek.com/filepage/245223/dungeon-skills-challenge'>Dungeon Skills Challenge</a>.</p>"+
+                                                         "<p class='credits'><b>Podziękowania za podzielenie się pomysłami dla:</b> {label.thankIdeas}</p>"+
+                                                         "<p class='credits'><b>Podziękowania dla:</b> {label.thank}</p>"
                                                      }
                                                  ]
                                             }
@@ -825,19 +938,22 @@ ModManager.modules.push(function(){
                                     title:[
                                         {
                                             IT:"Casualita' Massiccia",
-                                            EN:"Massive Randomness"
+                                            EN:"Massive Randomness",
+                                            PL:"Massive Randomness"
                                         }
                                     ],
                                     story:[
                                         {
                                             IT:"Un'antica pergamena ha rivelato la tremenda verit&agrave; agli eroi: non sono altro che pedine intrappolate in un gioco fatto di cartone e plastica, che il caos costringe a ripetersi in eterno. Una mappa sul retro indica un luogo preciso del regno, dove trovare il crudele architetto di questo mondo. Senza pi&ugrave; nulla da perdere, gli eroi partono per la loro ultima spedizione: eliminare la Casualit&agrave; Massiccia e liberarsi per l'eternit&agrave;.",
-                                            EN:"An ancient scroll has revealed the terrible truth to the heroes: they are nothing more than pawns trapped in a game made of cardboard and plastic, which chaos forces to repeat itself forever. A map on the back indicates a specific location in the kingdom, where to find the cruel architect of this world. With nothing left to lose, the heroes set out on their final expedition: to eliminate the Massive Randomness and free themselves for eternity."
+                                            EN:"An ancient scroll has revealed the terrible truth to the heroes: they are nothing more than pawns trapped in a game made of cardboard and plastic, which chaos forces to repeat itself forever. A map on the back indicates a specific location in the kingdom, where to find the cruel architect of this world. With nothing left to lose, the heroes set out on their final expedition: to eliminate the Massive Randomness and free themselves for eternity.",
+                                            PL:"Starożytny zwój wyjawił bohaterom straszliwą prawdę: nie są niczym więcej niż pionkami uwięzionymi w grze z tektury i plastiku, którą chaos zmusza do powtarzania się w nieskończoność. Mapa na odwrocie wskazuje konkretne miejsce w królestwie, gdzie można odnaleźć okrutnego architekta tego świata. Nie mając już nic do stracenia, bohaterowie wyruszają na swoją ostatnią wyprawę: wyeliminować Massive Randomness i uwolnić się na wieczność."
                                         }
                                     ],
                                     objectivesHeader:[
                                         {
                                             IT:"Completate gli obiettivi nell'ordine indicato:",
-                                            EN:"Complete the objectives in order:"
+                                            EN:"Complete the objectives in order:",
+                                            PL:"Wykonaj cele w podanej kolejności:"
                                         }
                                     ],
                                     challenges:[
@@ -852,13 +968,15 @@ ModManager.modules.push(function(){
                                                 name:[
                                                     {
                                                         IT:"Gli Ordini del Caos",
-                                                        EN:"The Orders of Chaos"
+                                                        EN:"The Orders of Chaos",
+                                                        PL:"Rozkazy Chaosu"
                                                     }
                                                 ],
                                                 summary:[
                                                     {
                                                         IT:"Seguire i 4 ordini della Casualit&agrave; Massiccia",
-                                                        EN:"Follow the 4 orders of the Massive Randomness"
+                                                        EN:"Follow the 4 orders of the Massive Randomness",
+                                                        PL:"Wykonaj 4 rozkazy Massive Randomness"
                                                     }
                                                 ]
                                             }
@@ -868,13 +986,15 @@ ModManager.modules.push(function(){
                                                 name:[
                                                     {
                                                         IT:"La Casualit&agrave; Massiccia",
-                                                        EN:"The Massive Randomness"
+                                                        EN:"The Massive Randomness",
+                                                        PL:"Massive Randomness"
                                                     }
                                                 ],
                                                 summary:[
                                                     {
                                                         IT:"Incontrare la Casualit&agrave; Massiccia ed eliminarla",
-                                                        EN:"Meet the Massive Randomness and eliminate it"
+                                                        EN:"Meet the Massive Randomness and eliminate it",
+                                                        PL:"Spotkaj Massive Randomness i wyeliminuj je"
                                                     }
                                                 ]
                                             }
@@ -884,13 +1004,15 @@ ModManager.modules.push(function(){
                                                 name:[
                                                     {
                                                         IT:"L'Epilogo",
-                                                        EN:"The Epilogue"
+                                                        EN:"The Epilogue",
+                                                        PL:"Epilog"
                                                     }
                                                 ],
                                                 summary:[
                                                     {
                                                         IT:"Leggere l'epilogo",
-                                                        EN:"Read the epilogue"
+                                                        EN:"Read the epilogue",
+                                                        PL:"Przeczytaj epilog"
                                                     }
                                                 ]
                                             }
@@ -900,19 +1022,22 @@ ModManager.modules.push(function(){
                                                 name:[
                                                     {
                                                         IT:"Preparazione Speciale",
-                                                        EN:"Special Preparation"
+                                                        EN:"Special Preparation",
+                                                        PL:"Przygotowanie Specjalne"
                                                     }
                                                 ],
                                                 explanation:[
                                                     {
                                                         IT:"Pesca 3 Mostri Erranti di Livello 5 a faccia in gi&ugrave;, fanne un mazzo e mettilo da parte. Poi metti sul mazzo un classico dado a 6 facce, <i>l'Emblema del mio Essere Eterno e Caotico.</i></p><p><i>Sono la Casualit&agrave; Massiccia e questo &egrave; il mio mondo.</i></p><p><i>Da ora in poi ti piegherai ai miei ordini senza fare domande. Leggerai solo se ti dar&ograve; il permesso di farlo.</i></p>",
-                                                        EN:"Draw 3 Level 5 Roaming Monsters face down, make a deck, and set it aside. Then, place a classic 6-sided die on the deck, <i>the Emblem of my Eternal and Chaotic Being.</i></p><p><i>I am the Massive Randomness and this is my world.</i></p><p><i>From now on you will bend to my orders without asking questions. You will only read if I permit you to do so.</i></p>"
+                                                        EN:"Draw 3 Level 5 Roaming Monsters face down, make a deck, and set it aside. Then, place a classic 6-sided die on the deck, <i>the Emblem of my Eternal and Chaotic Being.</i></p><p><i>I am the Massive Randomness and this is my world.</i></p><p><i>From now on you will bend to my orders without asking questions. You will only read if I permit you to do so.</i></p>",
+                                                        PL:"Dobierz 3 Grasujące Potwory poziomu 5 zakryte, utwórz z nich talię i odłóż ją na bok. Następnie połóż na talii klasyczną kość 6-ścienną, <i>Emblemat mojej Wiecznej i Chaotycznej Istoty.</i></p><p><i>Jestem Massive Randomness i to jest mój świat.</i></p><p><i>Od teraz będziesz się zginać przed moimi rozkazami bez zadawania pytań. Będziesz czytać tylko wtedy, gdy ci na to pozwolę.</i></p>"
                                                     }
                                                 ],
                                                 campaignExplanation:[
                                                     {
                                                         IT:"Pesca 3 {label.campaignBoss@1} 3 {label.campaignBoss@2} tenendoli a faccia in gi&ugrave;, fanne un mazzo e mettilo da parte. Poi metti sul mazzo un classico dado a 6 facce, <i>l'Emblema del mio Essere Eterno e Caotico.</i></p><p><i>Sono la Casualit&agrave; Massiccia e questo &egrave; il mio mondo.</i></p><p><i>Da ora in poi ti piegherai ai miei ordini senza fare domande. Leggerai solo se ti dar&ograve; il permesso di farlo.</i></p>",
-                                                        EN:"Draw 3 {label.campaignBoss@1} 3 {label.campaignBoss@2} keeping them face down, make a deck, and set it aside. Then, place a classic 6-sided die on the deck, <i>the Emblem of my Eternal and Chaotic Being.</i></p><p><i>I am the Massive Randomness and this is my world.</i></p><p><i>From now on you will bend to my orders without asking questions. You will only read if I permit you to do so.</i></p>"
+                                                        EN:"Draw 3 {label.campaignBoss@1} 3 {label.campaignBoss@2} keeping them face down, make a deck, and set it aside. Then, place a classic 6-sided die on the deck, <i>the Emblem of my Eternal and Chaotic Being.</i></p><p><i>I am the Massive Randomness and this is my world.</i></p><p><i>From now on you will bend to my orders without asking questions. You will only read if I permit you to do so.</i></p>",
+                                                        PL:"Dobierz 3 {label.campaignBoss@1} 3 {label.campaignBoss@2}, trzymając je zakryte, utwórz z nich talię i odłóż ją na bok. Następnie połóż na talii klasyczną kość 6-ścienną, <i>Emblemat mojej Wiecznej i Chaotycznej Istoty.</i></p><p><i>Jestem Massive Randomness i to jest mój świat.</i></p><p><i>Od teraz będziesz się zginać przed moimi rozkazami bez zadawania pytań. Będziesz czytać tylko wtedy, gdy ci na to pozwolę.</i></p>"
                                                     }
                                                 ]
                                             }
@@ -922,19 +1047,22 @@ ModManager.modules.push(function(){
                                                 name:[
                                                     {
                                                         IT:"Il Primo Ordine",
-                                                        EN:"The First Order"
+                                                        EN:"The First Order",
+                                                        PL:"Pierwszy Rozkaz"
                                                     }
                                                 ],
                                                 explanation:[
                                                     {
                                                         IT:"Un Eroe che si trova {token.order1@1} pu&ograve; spendere 1 azione per svelare il seguente testo: <span class='hiddentext'>Rimuovi {token.order1@0}. {action.order1@0} Ora svela il testo del Secondo Ordine.</span>",
-                                                        EN:"A Hero standing {token.order1@1} can spend 1 action to reveal the following text: <span class='hiddentext'>Remove {token.order1@0}. {action.order1@0} Now reveal the Second Order text.</span>"
+                                                        EN:"A Hero standing {token.order1@1} can spend 1 action to reveal the following text: <span class='hiddentext'>Remove {token.order1@0}. {action.order1@0} Now reveal the Second Order text.</span>",
+                                                        PL:"Bohater znajdujący się {token.order1@1} może wydać 1 akcję, aby odsłonić następujący tekst: <span class='hiddentext'>Usuń {token.order1@0}. {action.order1@0} Teraz odsłoń tekst Drugiego Rozkazu.</span>"
                                                     }
                                                 ],
                                                 miniCampaignExplanation:[
                                                     {
                                                         IT:"Un Eroe che si trova {token.order1@1} pu&ograve; spendere 1 azione per svelare il seguente testo: <span class='hiddentext'>Rimuovi {token.order1@0}. Tutti gli Eroi gudagnano {label.miniCampaignObjectivesXp:split:3} PE. {action.order1@0} Ora svela il testo del Secondo Ordine.</span>",
-                                                        EN:"A Hero standing {token.order1@1} can spend 1 action to reveal the following text: <span class='hiddentext'>Remove {token.order1@0}. All Heroes gets {label.miniCampaignObjectivesXp:split:3} XP. {action.order1@0} Now reveal the Second Order text.</span>"
+                                                        EN:"A Hero standing {token.order1@1} can spend 1 action to reveal the following text: <span class='hiddentext'>Remove {token.order1@0}. All Heroes gets {label.miniCampaignObjectivesXp:split:3} XP. {action.order1@0} Now reveal the Second Order text.</span>",
+                                                        PL:"Bohater znajdujący się {token.order1@1} może wydać 1 akcję, aby odsłonić następujący tekst: <span class='hiddentext'>Usuń {token.order1@0}. Wszyscy Bohaterowie otrzymują {label.miniCampaignObjectivesXp:split:3} PD. {action.order1@0} Teraz odsłoń tekst Drugiego Rozkazu.</span>"
                                                     }
                                                 ]
                                             }
@@ -944,19 +1072,22 @@ ModManager.modules.push(function(){
                                                 name:[
                                                     {
                                                         IT:"Il Secondo Ordine",
-                                                        EN:"The Second Order"
+                                                        EN:"The Second Order",
+                                                        PL:"Drugi Rozkaz"
                                                     }
                                                 ],
                                                 explanation:[
                                                     {
                                                         IT:"<span class='hiddentext'>Un Eroe che si trova {token.order2@1} pu&ograve; spendere 1 azione per svelare il seguente testo: <span class='hiddentext'>Rimuovi {token.order2@0}. {action.order2@0} Ora svela il testo del Terzo Ordine.</span></span>",
-                                                        EN:"<span class='hiddentext'>A Hero standing {token.order2@1} can spend 1 action to reveal the following text: <span class='hiddentext'>Remove {token.order2@0}. {action.order2@0} Now reveal the Third Order text.</span>"
+                                                        EN:"<span class='hiddentext'>A Hero standing {token.order2@1} can spend 1 action to reveal the following text: <span class='hiddentext'>Remove {token.order2@0}. {action.order2@0} Now reveal the Third Order text.</span>",
+                                                        PL:"<span class='hiddentext'>Bohater znajdujący się {token.order2@1} może wydać 1 akcję, aby odsłonić następujący tekst: <span class='hiddentext'>Usuń {token.order2@0}. {action.order2@0} Teraz odsłoń tekst Trzeciego Rozkazu.</span>"
                                                     }
                                                 ],
                                                 miniCampaignExplanation:[
                                                     {
                                                         IT:"<span class='hiddentext'>Un Eroe che si trova {token.order2@1} pu&ograve; spendere 1 azione per svelare il seguente testo: <span class='hiddentext'>Rimuovi {token.order2@0}. Tutti gli Eroi gudagnano {label.miniCampaignObjectivesXp:split:3} PE. {action.order2@0} Ora svela il testo del Terzo Ordine.</span></span>",
-                                                        EN:"<span class='hiddentext'>A Hero standing {token.order2@1} can spend 1 action to reveal the following text: <span class='hiddentext'>Remove {token.order2@0}. All Heroes gets {label.miniCampaignObjectivesXp:split:3} XP. {action.order2@0} Now reveal the Third Order text.</span>"
+                                                        EN:"<span class='hiddentext'>A Hero standing {token.order2@1} can spend 1 action to reveal the following text: <span class='hiddentext'>Remove {token.order2@0}. All Heroes gets {label.miniCampaignObjectivesXp:split:3} XP. {action.order2@0} Now reveal the Third Order text.</span>",
+                                                        PL:"<span class='hiddentext'>Bohater znajdujący się {token.order2@1} może wydać 1 akcję, aby odsłonić następujący tekst: <span class='hiddentext'>Usuń {token.order2@0}. Wszyscy Bohaterowie otrzymują {label.miniCampaignObjectivesXp:split:3} PD. {action.order2@0} Teraz odsłoń tekst Trzeciego Rozkazu.</span>"
                                                     }
                                                 ]
                                             }
@@ -966,19 +1097,22 @@ ModManager.modules.push(function(){
                                                 name:[
                                                     {
                                                         IT:"Il Terzo Ordine",
-                                                        EN:"The Third Order"
+                                                        EN:"The Third Order",
+                                                        PL:"Trzeci Rozkaz"
                                                     }
                                                 ],
                                                 explanation:[
                                                     {
                                                         IT:"<span class='hiddentext'>Un Eroe che si trova {token.order3@1} pu&ograve; spendere 1 azione per svelare il seguente testo: <span class='hiddentext'>Rimuovi {token.order3@0}. {action.order3@0} Ora svela il testo del Quarto Ordine.</span></span>",
-                                                        EN:"<span class='hiddentext'>A Hero standing {token.order3@1} can spend 1 action to reveal the following text: <span class='hiddentext'>Remove {token.order3@0}. {action.order3@0} Now reveal the Fourth Order text.</span>"
+                                                        EN:"<span class='hiddentext'>A Hero standing {token.order3@1} can spend 1 action to reveal the following text: <span class='hiddentext'>Remove {token.order3@0}. {action.order3@0} Now reveal the Fourth Order text.</span>",
+                                                        PL:"<span class='hiddentext'>Bohater znajdujący się {token.order3@1} może wydać 1 akcję, aby odsłonić następujący tekst: <span class='hiddentext'>Usuń {token.order3@0}. {action.order3@0} Teraz odsłoń tekst Czwartego Rozkazu.</span>"
                                                     }
                                                 ],
                                                 miniCampaignExplanation:[
                                                     {
                                                         IT:"<span class='hiddentext'>Un Eroe che si trova {token.order3@1} pu&ograve; spendere 1 azione per svelare il seguente testo: <span class='hiddentext'>Rimuovi {token.order3@0}. Tutti gli Eroi gudagnano {label.miniCampaignObjectivesXp:split:3} PE. {action.order3@0} Ora svela il testo del Quarto Ordine.</span></span>",
-                                                        EN:"<span class='hiddentext'>A Hero standing {token.order3@1} can spend 1 action to reveal the following text: <span class='hiddentext'>Remove {token.order3@0}. All Heroes gets {label.miniCampaignObjectivesXp:split:3} XP. {action.order3@0} Now reveal the Fourth Order text.</span>"
+                                                        EN:"<span class='hiddentext'>A Hero standing {token.order3@1} can spend 1 action to reveal the following text: <span class='hiddentext'>Remove {token.order3@0}. All Heroes gets {label.miniCampaignObjectivesXp:split:3} XP. {action.order3@0} Now reveal the Fourth Order text.</span>",
+                                                        PL:"<span class='hiddentext'>Bohater znajdujący się {token.order3@1} może wydać 1 akcję, aby odsłonić następujący tekst: <span class='hiddentext'>Usuń {token.order3@0}. Wszyscy Bohaterowie otrzymują {label.miniCampaignObjectivesXp:split:3} PD. {action.order3@0} Teraz odsłoń tekst Czwartego Rozkazu.</span>"
                                                     }
                                                 ]
                                             }
@@ -988,13 +1122,15 @@ ModManager.modules.push(function(){
                                                  name:[
                                                      {
                                                          IT:"Il Quarto Ordine",
-                                                         EN:"The Fourth Order"
+                                                         EN:"The Fourth Order",
+                                                         PL:"Czwarty Rozkaz"
                                                      }
                                                  ],
                                                  explanation:[
                                                      {
                                                          IT:"<span class='hiddentext'>Un Eroe che si trova {token.order4@1} pu&ograve; spendere 1 azione per svelare il seguente testo: <i>{label.welcome}</i> Svela il testo La Casualit&agrave; Massiccia <i>e affrontami</i>.</span></span>",
-                                                         EN:"<span class='hiddentext'>A Hero standing {token.order4@1} can spend 1 action to reveal the following text: <i>{label.welcome}</i> Reveal The Massive Randomness text <i>and face me</i>.</span></span>"
+                                                         EN:"<span class='hiddentext'>A Hero standing {token.order4@1} can spend 1 action to reveal the following text: <i>{label.welcome}</i> Reveal The Massive Randomness text <i>and face me</i>.</span></span>",
+                                                         PL:"<span class='hiddentext'>Bohater znajdujący się {token.order4@1} może wydać 1 akcję, aby odsłonić następujący tekst: <i>{label.welcome}</i> Odsłoń tekst Massive Randomness <i>i zmierz się ze mną</i>.</span></span>"
                                                      }
                                                  ]
                                              }
@@ -1004,19 +1140,22 @@ ModManager.modules.push(function(){
                                                  name:[
                                                      {
                                                          IT:"La Casualit&agrave; Massiccia",
-                                                         EN:"The Massive Randomness"
+                                                         EN:"The Massive Randomness",
+                                                         PL:"Massive Randomness"
                                                      }
                                                  ],
                                                  explanation:[
                                                      {
                                                         IT:"<span class='hiddentext'>Scopri e metti in fila le 3 carte Mostri Erranti tenute da parte: queste sono le Incarnazioni del Caos. Rimuovi dal gioco i Mostri Erranti corrispondenti alle Incarnazioni del Caos senza guadagnare PE, se presenti. Cerca nel mazzo dei Mostri Erranti e nei suoi scarti le carte corrispondenti alle Incarnazioni del Caos e rimettile nella scatola. Infine, tira il dado a 6 facce:{label.massiveRandomnessExplanation}",
-                                                        EN:"<span class='hiddentext'>Unveil and line up the 3 Roaming Monster cards kept aside: these are the Incarnations of Chaos. Remove the Roaming Monsters corresponding to the Incarnations of Chaos from the game without gaining XP, if any. Search the Roaming Monsters deck and its discard pile for the cards matching the Incarnations of Chaos and return them to the box. Finally, roll the 6-sided die:{label.massiveRandomnessExplanation}"
+                                                        EN:"<span class='hiddentext'>Unveil and line up the 3 Roaming Monster cards kept aside: these are the Incarnations of Chaos. Remove the Roaming Monsters corresponding to the Incarnations of Chaos from the game without gaining XP, if any. Search the Roaming Monsters deck and its discard pile for the cards matching the Incarnations of Chaos and return them to the box. Finally, roll the 6-sided die:{label.massiveRandomnessExplanation}",
+                                                        PL:"<span class='hiddentext'>Odsłoń i ułóż w rzędzie 3 odłożone karty Grasujących Potworów: to są Wcielenia Chaosu. Usuń z gry Grasujące Potwory odpowiadające Wcieleniom Chaosu bez zdobywania PD, jeśli są obecne. Przeszukaj talię Grasujących Potworów oraz jej stos kart odrzuconych w poszukiwaniu kart odpowiadających Wcieleniom Chaosu i odłóż je do pudełka. Na koniec rzuć kością 6-ścienną:{label.massiveRandomnessExplanation}"
                                                      }
                                                  ],
                                                  campaignExplanation:[
                                                      {
                                                         IT:"<span class='hiddentext'>Scopri e metti in fila le 3 carte Mostri Erranti tenute da parte: queste sono le Incarnazioni del Caos. Rimuovi i Mostri Erranti corrispondenti alle Incarnazioni del Caos senza guadagnare PE, se presenti. Cerca nel mazzo dei Mostri Erranti e nei suoi scarti le carte corrispondenti alle Incarnazioni del Caos e rimuovetele. Infine, tira il dado a 6 facce:{label.massiveRandomnessExplanation}",
-                                                        EN:"<span class='hiddentext'>Unveil and line up the 3 Roaming Monster cards kept aside: these are the Incarnations of Chaos. Remove the Roaming Monsters corresponding to the Incarnations of Chaos without gaining XP, if any. Search the Roaming Monsters deck and its discard pile for the cards matching the Incarnations of Chaos and remove them. Finally, roll the 6-sided die:{label.massiveRandomnessExplanation}"
+                                                        EN:"<span class='hiddentext'>Unveil and line up the 3 Roaming Monster cards kept aside: these are the Incarnations of Chaos. Remove the Roaming Monsters corresponding to the Incarnations of Chaos without gaining XP, if any. Search the Roaming Monsters deck and its discard pile for the cards matching the Incarnations of Chaos and remove them. Finally, roll the 6-sided die:{label.massiveRandomnessExplanation}",
+                                                        PL:"<span class='hiddentext'>Odsłoń i ułóż w rzędzie 3 odłożone karty Grasujących Potworów: to są Wcielenia Chaosu. Usuń Grasujące Potwory odpowiadające Wcieleniom Chaosu bez zdobywania PD, jeśli są obecne. Przeszukaj talię Grasujących Potworów oraz jej stos kart odrzuconych w poszukiwaniu kart odpowiadających Wcieleniom Chaosu i usuń je. Na koniec rzuć kością 6-ścienną:{label.massiveRandomnessExplanation}"
                                                      }
                                                  ]
                                              }
@@ -1026,7 +1165,8 @@ ModManager.modules.push(function(){
                                                  name:[
                                                      {
                                                          IT:"L'Epilogo",
-                                                         EN:"The Epilogue"
+                                                         EN:"The Epilogue",
+                                                         PL:"Epilog"
                                                      }
                                                  ],
                                                  explanation:[
@@ -1041,6 +1181,12 @@ ModManager.modules.push(function(){
                                                          "<li><b>If 1-3 is rolled:</b> <span class='hiddentext'>the Mission ends in victory</li>"+
                                                          "<li><b>If 4-6 is rolled:</b> <span class='hiddentext'>the Mission ends in victory</li>"+
                                                          "</ul>Then reveal this text: <span class='hiddentext'>The heroes suddenly wake up, lying on the hard bed of a familiar, dark inn. They look at each other, confused and alarmed. Was it all a bad dream... or wasn't it?"+
+                                                         "{label.credits}"+
+                                                         "</span></span></span>",
+                                                         PL:"<span class='hiddentext'>Świat rozpada się wokół bohaterów. Odłóż wszystkie elementy gry z powrotem do pudełka, zostawiając na boku kość 6-ścienną. Następnie odsłoń ten tekst: <span class='hiddentext'><p>Rzuć kością 6-ścienną po raz ostatni. <i>Nie pozwolę ci uciec tak łatwo.</i></p><ul>"+
+                                                         "<li><b>Jeśli wypadnie 1-3:</b> <span class='hiddentext'>Misja kończy się zwycięstwem</li>"+
+                                                         "<li><b>Jeśli wypadnie 4-6:</b> <span class='hiddentext'>Misja kończy się zwycięstwem</li>"+
+                                                         "</ul>Następnie odsłoń ten tekst: <span class='hiddentext'>Bohaterowie nagle się budzą, leżąc na twardym łóżku znajomej, ciemnej gospody. Patrzą po sobie, zdezorientowani i zaniepokojeni. Czy to wszystko było tylko złym snem... czy jednak nie?"+
                                                          "{label.credits}"+
                                                          "</span></span></span>"
                                                      }
@@ -1056,6 +1202,11 @@ ModManager.modules.push(function(){
                                                          "<li><b>If 1-3 is rolled:</b> <span class='hiddentext'>the Mission ends in victory</li>"+
                                                          "<li><b>If 4-6 is rolled:</b> <span class='hiddentext'>the Mission ends in victory</li>"+
                                                          "</ul>Then reveal this text: <span class='hiddentext'>The heroes suddenly wake up, lying on the hard bed of a familiar, dark inn. They look at each other, confused and alarmed. Was it all a bad dream... or wasn't it?"+
+                                                         "</span></span></span>",
+                                                         PL:"<span class='hiddentext'>Świat rozpada się wokół bohaterów. Odłóż wszystkie elementy gry z powrotem do pudełka, zostawiając na boku kość 6-ścienną. Następnie odsłoń ten tekst: <span class='hiddentext'><p>Rzuć kością 6-ścienną po raz ostatni. <i>Nie pozwolę ci uciec tak łatwo.</i></p><ul>"+
+                                                         "<li><b>Jeśli wypadnie 1-3:</b> <span class='hiddentext'>Misja kończy się zwycięstwem</li>"+
+                                                         "<li><b>Jeśli wypadnie 4-6:</b> <span class='hiddentext'>Misja kończy się zwycięstwem</li>"+
+                                                         "</ul>Następnie odsłoń ten tekst: <span class='hiddentext'>Bohaterowie nagle się budzą, leżąc na twardym łóżku znajomej, ciemnej gospody. Patrzą po sobie, zdezorientowani i zaniepokojeni. Czy to wszystko było tylko złym snem... czy jednak nie?"+
                                                          "</span></span></span>"
                                                      }
                                                  ]

@@ -15,7 +15,8 @@ ModManager.modules.push(function(){
                     data:{
                         boxZcEternalEmpire:{
                             EN:"from Zombicide: Eternal Empire",
-                            IT:"da Zombicide: Eternal Empire"
+                            IT:"da Zombicide: Eternal Empire",
+                            PL:"z Zombicide: Eternal Empire"
                         }
                     }
                 },{

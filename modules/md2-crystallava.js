@@ -15,7 +15,8 @@ ModManager.modules.push(function(){
                     data:{
                         boxMd2CrystalLava:{
                             EN:"from MD: A Quest of Crystal &amp; Lava",
-                            IT:"da MD: Una Missione di Lava e Cristalli"
+                            IT:"da MD: Una Missione di Lava e Cristalli",
+                            PL:"z MD: A Quest of Crystal &amp; Lava"
                         }
                     }
                 },

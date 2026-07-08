@@ -9,7 +9,7 @@ header("Pragma: no-cache");
 
 ?>
 
-var CACHE = 'mr2-cache-v0.44b';
+var CACHE = 'mr2-cache-v0.45';
 var precacheFiles =
 
 <?php

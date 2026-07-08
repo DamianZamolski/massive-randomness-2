@@ -15,7 +15,8 @@ ModManager.modules.push(function(){
                     data:{
                         boxMd2CoreBox:{
                             EN:"from MD2: Hellscape",
-                            IT:"da MD2: Hellscape"
+                            IT:"da MD2: Hellscape",
+                            PL:"z MD2: Hellscape"
                         }
                     }
                 },{
@@ -23,31 +24,38 @@ ModManager.modules.push(function(){
                     data:{
                         yellowDie:{
                             EN:"<span class='symbol dice yellow'>Y</span>",
-                            IT:"<span class='symbol dice yellow'>G</span>"
+                            IT:"<span class='symbol dice yellow'>G</span>",
+                            PL:"<span class='symbol dice yellow'>Ż</span>"
                         },
                         orangeDie:{
                             EN:"<span class='symbol dice orange'>O</span>",
-                            IT:"<span class='symbol dice orange'>A</span>"
+                            IT:"<span class='symbol dice orange'>A</span>",
+                            PL:"<span class='symbol dice orange'>P</span>"
                         },
                         blueDie:{
                             EN:"<span class='symbol dice blue'>BL</span>",
-                            IT:"<span class='symbol dice blue'>B</span>"
+                            IT:"<span class='symbol dice blue'>B</span>",
+                            PL:"<span class='symbol dice blue'>N</span>"
                         },
                         blackDie:{
                             EN:"<span class='symbol dice black'>BK</span>",
-                            IT:"<span class='symbol dice black'>N</span>"
+                            IT:"<span class='symbol dice black'>N</span>",
+                            PL:"<span class='symbol dice black'>C</span>"
                         },
                         purpleDie:{
                             EN:"<span class='symbol dice purple'>P</span>",
-                            IT:"<span class='symbol dice purple'>V</span>"
+                            IT:"<span class='symbol dice purple'>V</span>",
+                            PL:"<span class='symbol dice purple'>F</span>"
                         },
                         greenDie:{
                             EN:"<span class='symbol dice green'>G</span>",
-                            IT:"<span class='symbol dice green'>V</span>"
+                            IT:"<span class='symbol dice green'>V</span>",
+                            PL:"<span class='symbol dice green'>Z</span>"
                         },
                         redDie:{
                             EN:"<span class='symbol dice red'>R</span>",
-                            IT:"<span class='symbol dice red'>R</span>"
+                            IT:"<span class='symbol dice red'>R</span>",
+                            PL:"<span class='symbol dice red'>Cz</span>"
                         },
                         sword:{
                             EN:"<span class='symbol icon sword'></span>"
@@ -101,7 +109,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Ponte", "Ponti" ],
-                                EN:[ "Bridge", "Bridges"]
+                                EN:[ "Bridge", "Bridges"],
+                                PL:[ "Most", "Mosty" ]
                             }
                         },
                         regularPortal:{
@@ -110,7 +119,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Segnalino Portale dei Mostri Erranti", "Segnalini Portale dei Mostri Erranti" ],
-                                EN:[ "Roaming Monster Portal Token", "Roaming Monster Portal Tokens" ]
+                                EN:[ "Roaming Monster Portal Token", "Roaming Monster Portal Tokens" ],
+                                PL:[ "Żeton Portalu Grasujących Potworów", "Żetony Portalu Grasujących Potworów" ]
                             }
                         },
                         portal3:{
@@ -120,7 +130,8 @@ ModManager.modules.push(function(){
                             aggregateTo:"greenPortal",
                             label:{
                                 IT:[ "Segnalino Portale 3+", "Segnalini Portale 3+" ],
-                                EN:[ "Portal Token 3+", "Portal Tokens 3+" ]
+                                EN:[ "Portal Token 3+", "Portal Tokens 3+" ],
+                                PL:[ "Żeton Portalu 3+", "Żetony Portalu 3+" ]
                             }
                         },
                         portal5:{
@@ -130,7 +141,8 @@ ModManager.modules.push(function(){
                             aggregateTo:"greenPortal",
                             label:{
                                 IT:[ "Segnalino Portale 5+", "Segnalini Portale 5+" ],
-                                EN:[ "Portal Token 5+", "Portal Tokens 5+" ]
+                                EN:[ "Portal Token 5+", "Portal Tokens 5+" ],
+                                PL:[ "Żeton Portalu 5+", "Żetony Portalu 5+" ]
                             }
                         },
                         door:{
@@ -140,7 +152,8 @@ ModManager.modules.push(function(){
                             splitFlippedTo:"openDoor",
                             label:{
                                 IT:[ "Segnalino Porta Chiusa", "Segnalini Porta Chiusa" ],
-                                EN:[ "Closed Door", "Closed Doors" ]
+                                EN:[ "Closed Door", "Closed Doors" ],
+                                PL:[ "Zamknięte Drzwi", "Zamknięte Drzwi" ]
                             }
                         },
                         openDoor:{
@@ -149,7 +162,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Segnalino Porta Aperta", "Segnalini Porta Aperta" ],
-                                EN:[ "Open Door", "Open Doors" ]
+                                EN:[ "Open Door", "Open Doors" ],
+                                PL:[ "Otwarte Drzwi", "Otwarte Drzwi" ]
                             }
                         },
                         objective:{
@@ -160,7 +174,8 @@ ModManager.modules.push(function(){
                             splitFlippedTo:"objectiveFlipped",
                             label:{
                                 IT:[ "Segnalino Obiettivo con il Lato Colorato a Faccia in Su", "Segnalini Obiettivo con il Lato Colorato a Faccia in Su" ],
-                                EN:[ "Color-Side-Up Objective Token", "Color-Side-Up Objective Tokens" ]
+                                EN:[ "Color-Side-Up Objective Token", "Color-Side-Up Objective Tokens" ],
+                                PL:[ "Żeton Celu Kolorową Stroną do Góry", "Żetony Celu Kolorową Stroną do Góry" ]
                             }
                         },
                         mob:{
@@ -169,7 +184,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Segnalino Generazione", "Segnalini Generazione" ],
-                                EN:[ "Spawn Token", "Spawn Tokens" ]
+                                EN:[ "Spawn Token", "Spawn Tokens" ],
+                                PL:[ "Żeton Namnażania", "Żetony Namnażania" ]
                             }
                         },
                         loot:{
@@ -179,7 +195,8 @@ ModManager.modules.push(function(){
                             type:"variableAmount",
                             label:{
                                 IT:[ "Segnalino Bottino", "Segnalini Bottino" ],
-                                EN:[ "Loot Token", "Loot Tokens" ]
+                                EN:[ "Loot Token", "Loot Tokens" ],
+                                PL:[ "Żeton Łupu", "Żetony Łupu" ]
                             }
                         },
                         bearTrap:{
@@ -188,7 +205,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Segnalino Tagliola", "Segnalini Tagliola" ],
-                                EN:[ "Bear Trap Token", "Bear Trap Tokens" ]
+                                EN:[ "Bear Trap Token", "Bear Trap Tokens" ],
+                                PL:[ "Żeton Potrzasku", "Żetony Potrzasku" ]
                             }
                         },
                         spikeTrap:{
@@ -197,7 +215,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Segnalino Trappola con Spuntoni", "Segnalini Trappola con Spuntoni" ],
-                                EN:[ "Spike Trap Token", "Spike Trap Tokens" ]
+                                EN:[ "Spike Trap Token", "Spike Trap Tokens" ],
+                                PL:[ "Żeton Kolczastej Pułapki", "Żetony Kolczastej Pułapki" ]
                             }
                         },
                         forge:{
@@ -206,7 +225,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Segnalino Forgia", "Segnalini Forgia" ],
-                                EN:[ "Forge Token", "Forge Tokens" ]
+                                EN:[ "Forge Token", "Forge Tokens" ],
+                                PL:[ "Żeton Kuźni", "Żetony Kuźni" ]
                             }
                         },
                         pillar:{
@@ -215,7 +235,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Segnalino Colonna", "Segnalini Colonna" ],
-                                EN:[ "Pillar Token", "Pillar Tokens" ]
+                                EN:[ "Pillar Token", "Pillar Tokens" ],
+                                PL:[ "Żeton Kolumny", "Żetony Kolumny" ]
                             }
                         },
                         regularChest:{
@@ -224,7 +245,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Segnalino Forziere Regolare", "Segnalini Forziere Regolare" ],
-                                EN:[ "Regular Chest Token", "Regular Chest Tokens" ]
+                                EN:[ "Regular Chest Token", "Regular Chest Tokens" ],
+                                PL:[ "Żeton Zwykłej Skrzyni", "Żetony Zwykłej Skrzyni" ]
                             }
                         },
                         greaterChest:{
@@ -233,7 +255,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Segnalino Forziere Superiore", "Segnalini Forziere Superiore" ],
-                                EN:[ "Greater Chest Token", "Greater Chest Tokens" ]
+                                EN:[ "Greater Chest Token", "Greater Chest Tokens" ],
+                                PL:[ "Żeton Wielkiej Skrzyni", "Żetony Wielkiej Skrzyni" ]
                             }
                         },
                         fountain:{
@@ -242,7 +265,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Segnalino Fontana", "Segnalini Fontana" ],
-                                EN:[ "Fountain Token", "Fountain Tokens" ]
+                                EN:[ "Fountain Token", "Fountain Tokens" ],
+                                PL:[ "Żeton Fontanny", "Żetony Fontanny" ]
                             }
                         },
                         corruption:{
@@ -252,7 +276,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Segnalino Corruzione", "Segnalini Corruzione" ],
-                                EN:[ "Corruption Token", "Corruption Tokens" ]
+                                EN:[ "Corruption Token", "Corruption Tokens" ],
+                                PL:[ "Żeton Spaczenia", "Żetony Spaczenia" ]
                             }
                         },
                         time:{
@@ -262,7 +287,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Segnalino Tempo", "Segnalini Tempo" ],
-                                EN:[ "Time Token", "Time Tokens" ]
+                                EN:[ "Time Token", "Time Tokens" ],
+                                PL:[ "Żeton Czasu", "Żetony Czasu" ]
                             }
                         },
                         frost:{
@@ -271,7 +297,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Segnalino Gelo", "Segnalini Gelo" ],
-                                EN:[ "Frost Token", "Frost Tokens" ]
+                                EN:[ "Frost Token", "Frost Tokens" ],
+                                PL:[ "Żeton Mrozu", "Żetony Mrozu" ]
                             }
                         },
                         fire:{
@@ -280,7 +307,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Segnalino Fuoco", "Segnalini Fuoco" ],
-                                EN:[ "Fire Token", "Fire Tokens" ]
+                                EN:[ "Fire Token", "Fire Tokens" ],
+                                PL:[ "Żeton Ognia", "Żetony Ognia" ]
                             }
                         },
                 
@@ -293,7 +321,8 @@ ModManager.modules.push(function(){
                             type:"upTo",
                             label:{
                                 IT:[ "Segnalino Portale", "Segnalini Portale" ],
-                                EN:[ "Portal Token", "Portal Tokens" ]
+                                EN:[ "Portal Token", "Portal Tokens" ],
+                                PL:[ "Żeton Portalu", "Żetony Portalu" ]
                             }
                         },
                         objectiveFlipped:{
@@ -302,7 +331,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Segnalino Obiettivo Grigio", "Segnalini Obiettivo Grigio" ],
-                                EN:[ "Gray Objective Token", "Gray Objective Tokens" ]
+                                EN:[ "Gray Objective Token", "Gray Objective Tokens" ],
+                                PL:[ "Szary Żeton Celu", "Szare Żetony Celu" ]
                             }
                         },
                         startPoint:{
@@ -311,7 +341,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Zona di Partenza degli Eroi", "Zone di Partenza degli Eroi" ],
-                                EN:[ "Hero Starting Zone", "Hero Starting Zones" ]
+                                EN:[ "Hero Starting Zone", "Hero Starting Zones" ],
+                                PL:[ "Strefa Startowa Bohaterów", "Strefy Startowe Bohaterów" ]
                             }
                         },
                         startMob:{
@@ -320,7 +351,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Orda di Partenza", "Orde di Partenza" ],
-                                EN:[ "Starting Mob Zone", "Starting Mob Zones" ]
+                                EN:[ "Starting Mob Zone", "Starting Mob Zones" ],
+                                PL:[ "Startowa Strefa Zgrai", "Startowe Strefy Zgrai" ]
                             }
                         },
                         startRoaming:{
@@ -329,7 +361,8 @@ ModManager.modules.push(function(){
                             },
                             label:{
                                 IT:[ "Mostro Errante di Partenza", "Mostri Erranti di Partenza" ],
-                                EN:[ "Starting Roaming Monster Zone", "Starting Roaming Monster Zones" ]
+                                EN:[ "Starting Roaming Monster Zone", "Starting Roaming Monster Zones" ],
+                                PL:[ "Startowa Strefa Grasującego Potwora", "Startowe Strefy Grasujących Potworów" ]
                             }
                         }
                     }
